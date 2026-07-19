@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>校園生物仿生科技｜課程簡介</title>
+<style>
+:root{
+  --bg:#f4f5f7; --panel:#ffffff; --text:#1a1a1a; --sub:#4a4a4a;
+  --accent:#2563eb; --accent2:#1d4ed8; --border:#e2e5ea; --shadow:rgba(0,0,0,.10);
+  --barbg:#ffffff; --thumbbg:#eceef2; --thumbactive:#2563eb;
+}
+html[data-theme="dark"]{
+  --bg:#0d0f14; --panel:#161a22; --text:#f3f4f6; --sub:#c2c7d0;
+  --accent:#60a5fa; --accent2:#3b82f6; --border:#2a2f3a; --shadow:rgba(0,0,0,.5);
+  --barbg:#12151c; --thumbbg:#1f2430; --thumbactive:#60a5fa;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;
+  background:var(--bg); color:var(--text);
+  height:100vh; display:flex; flex-direction:column; overflow:hidden;
+  transition:background .3s,color .3s;
+}
+/* ---- Top bar ---- */
+header{
+  display:flex; align-items:center; gap:14px; padding:12px 20px;
+  background:var(--barbg); border-bottom:1px solid var(--border);
+  box-shadow:0 2px 10px var(--shadow); z-index:20; flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto}
+.logo{
+  width:40px;height:40px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,#2563eb,#7c3aed);
+  display:flex;align-items:center;justify-content:center;font-size:22px;
+}
+h1{font-size:22px;font-weight:800;letter-spacing:.5px;line-height:1.1}
+.subttl{font-size:12px;color:var(--sub);font-weight:500}
+.controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.btn{
+  border:1px solid var(--border); background:var(--panel); color:var(--text);
+  padding:9px 15px; border-radius:10px; font-size:14px; font-weight:600;
+  cursor:pointer; display:inline-flex; align-items:center; gap:7px;
+  transition:transform .12s,background .2s,border-color .2s;
+}
+.btn:hover{transform:translateY(-1px);border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.sec-input{
+  display:flex;align-items:center;gap:6px;font-size:13px;color:var(--sub);
+  background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:6px 11px;
+}
+.sec-input input{
+  width:52px;border:none;background:transparent;color:var(--text);
+  font-size:15px;font-weight:700;text-align:center;outline:none;
+}
+.chk{
+  display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--sub);
+  background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:7px 12px;cursor:pointer;user-select:none;
+}
+.chk input{width:16px;height:16px;accent-color:var(--accent);cursor:pointer}
+.sec-input select{
+  border:none;background:transparent;color:var(--text);
+  font-size:13px;font-weight:700;outline:none;cursor:pointer;max-width:170px;
+}
+.sec-input select option{color:#111}
+/* ---- Main split ---- */
+main{flex:1;display:flex;min-height:0;position:relative}
+.slide-pane{
+  flex:0 0 66%; max-width:66%; background:var(--bg);
+  display:flex;align-items:center;justify-content:center;
+  padding:26px; position:relative; overflow:hidden;
+}
+.slide-pane img{
+  max-width:100%;max-height:100%;object-fit:contain;
+  border-radius:12px; box-shadow:0 10px 34px var(--shadow);
+  background:#fff;
+}
+.text-pane{
+  flex:1; min-width:0; background:var(--panel); border-left:1px solid var(--border);
+  padding:24px 26px; overflow-y:auto; display:flex;flex-direction:column;
+}
+.pagechip{
+  align-self:flex-start; font-size:12px; font-weight:700; color:#fff;
+  background:var(--accent); padding:3px 12px; border-radius:20px; margin-bottom:12px;
+}
+.text-pane h2{
+  font-size:22px; font-weight:800; line-height:1.3; margin-bottom:14px;
+  color:var(--text); border-bottom:3px solid var(--accent); padding-bottom:11px;
+}
+.text-pane p{
+  font-size:16px; line-height:1.7; color:var(--sub); margin-bottom:13px;
+  letter-spacing:.2px;
+}
+.text-pane p:last-child{margin-bottom:0}
+/* Nav arrows over slide */
+.nav-arrow{
+  position:absolute; top:50%; transform:translateY(-50%);
+  width:48px;height:48px;border-radius:50%;border:none; cursor:pointer;
+  background:rgba(37,99,235,.85); color:#fff; font-size:24px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 14px rgba(0,0,0,.3); transition:background .2s,transform .12s; z-index:6;
+}
+.nav-arrow:hover{background:var(--accent2);transform:translateY(-50%) scale(1.08)}
+.nav-arrow.prev{left:16px}
+.nav-arrow.next{right:16px}
+/* ---- Thumbnail strip ---- */
+.filmstrip{
+  background:var(--barbg); border-top:1px solid var(--border);
+  padding:9px 12px; display:flex; align-items:center; gap:10px; z-index:15;
+}
+.strip-scroll{
+  display:flex; gap:8px; overflow-x:auto; overflow-y:hidden; padding:3px 2px 7px;
+  scroll-behavior:smooth; flex:1;
+}
+.strip-scroll::-webkit-scrollbar{height:8px}
+.strip-scroll::-webkit-scrollbar-thumb{background:var(--border);border-radius:4px}
+.thumb{
+  flex:none; width:118px; height:67px; border-radius:7px; cursor:pointer;
+  border:3px solid transparent; background:var(--thumbbg); position:relative;
+  overflow:hidden; transition:border-color .15s,transform .12s;
+}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb:hover{transform:translateY(-2px)}
+.thumb.active{border-color:var(--thumbactive)}
+.thumb .tn{
+  position:absolute;left:0;bottom:0;background:rgba(0,0,0,.62);color:#fff;
+  font-size:11px;font-weight:700;padding:1px 6px;border-top-right-radius:6px;
+}
+.jump{
+  display:flex;align-items:center;gap:7px;font-size:13px;color:var(--sub);flex:none;
+}
+.jump input{
+  width:56px;padding:6px;border-radius:8px;border:1px solid var(--border);
+  background:var(--panel);color:var(--text);text-align:center;font-size:14px;font-weight:700;
+}
+/* ---- Fullscreen presentation ---- */
+#fs{
+  position:fixed;inset:0;background:#000;z-index:100;display:none;
+  align-items:center;justify-content:center;
+}
+#fs.show{display:flex}
+#fs img{max-width:100%;max-height:100%;object-fit:contain}
+.fs-ui{
+  position:fixed;top:18px;right:18px;display:flex;gap:10px;align-items:center;
+  z-index:110; opacity:.25; transition:opacity .25s;
+}
+#fs:hover .fs-ui{opacity:1}
+.fs-btn{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;
+  padding:9px 14px;border-radius:9px;font-size:14px;font-weight:600;cursor:pointer;
+  backdrop-filter:blur(6px);
+}
+.fs-btn:hover{background:rgba(255,255,255,.28)}
+.fs-count{
+  position:fixed;bottom:20px;left:50%;transform:translateX(-50%);
+  color:#fff;background:rgba(0,0,0,.5);padding:6px 18px;border-radius:20px;
+  font-size:15px;font-weight:700;z-index:110;opacity:.3;transition:opacity .25s;
+}
+#fs:hover .fs-count{opacity:1}
+.fs-arrow{
+  position:fixed;top:50%;transform:translateY(-50%);width:56px;height:56px;border-radius:50%;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);color:#fff;
+  font-size:28px;cursor:pointer;z-index:110;opacity:.2;transition:opacity .25s;
+  display:flex;align-items:center;justify-content:center;
+}
+#fs:hover .fs-arrow{opacity:.85}
+.fs-arrow.p{left:22px}.fs-arrow.n{right:22px}
+/* ---- Footer ---- */
+footer{
+  background:var(--barbg);border-top:1px solid var(--border);
+  text-align:center;padding:8px;font-size:13px;color:var(--sub);font-weight:600;letter-spacing:.5px;
+}
+footer b{color:var(--accent);font-weight:800}
+/* ---- Responsive ---- */
+@media(max-width:860px){
+  main{flex-direction:column}
+  .slide-pane{flex:0 0 52%;max-width:100%;padding:14px}
+  .text-pane{border-left:none;border-top:1px solid var(--border);padding:16px}
+  .text-pane h2{font-size:19px}
+  .text-pane p{font-size:15px;line-height:1.65}
+  h1{font-size:18px}
+  .thumb{width:92px;height:52px}
+}
+.playing-badge{
+  position:absolute;top:16px;left:16px;background:rgba(37,99,235,.9);color:#fff;
+  padding:5px 13px;border-radius:20px;font-size:13px;font-weight:700;z-index:6;display:none;
+}
+.playing-badge.show{display:block}
+</style>
+</head>
+<body data-theme="light">
+<header>
+  <div class="brand">
+    <div class="logo">✈️</div>
+    <div>
+      <h1>校園生物仿生科技｜課程簡介</h1>
+      <div class="subttl">研習教學簡報 · 圖文對照瀏覽</div>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="sec-input" title="設定自動播放秒數">
+      <span>秒數</span><input id="secIn" type="number" min="1" max="120" value="8"><span>秒</span>
+    </div>
+    <button class="btn" id="autoBtn">▶ 自動播放</button>
+    <label class="chk" title="開啟後，自動播放會唸完整頁旁白才換頁；關閉則依上方秒數換頁">
+      <input type="checkbox" id="waitSpeak" checked> 朗讀完才換頁
+    </label>
+    <div class="sec-input" title="選擇朗讀語音（清單依你電腦已安裝的語音而定，建議挑「Google」或加強版語音最自然）">
+      <span>語音</span><select id="voiceSel"></select>
+    </div>
+    <div class="sec-input" title="設定朗讀語速">
+      <span>語速</span><input id="rateIn" type="number" min="0.5" max="2" step="0.05" value="0.95"><span>×</span>
+    </div>
+    <div class="sec-input" title="設定音調高低（1 為原音，低一點較沉穩、高一點較活潑）">
+      <span>音調</span><input id="pitchIn" type="number" min="0.5" max="1.5" step="0.05" value="1.0"><span>♪</span>
+    </div>
+    <button class="btn" id="speakBtn">🔊 朗讀旁白</button>
+    <button class="btn primary" id="fsBtn">⛶ 全螢幕播放</button>
+    <button class="btn" id="themeBtn">🌙 深色</button>
+  </div>
+</header>
+
+<main>
+  <section class="slide-pane">
+    <div class="playing-badge" id="badge">自動播放中…</div>
+    <button class="nav-arrow prev" id="prev">‹</button>
+    <img id="mainImg" src="" alt="投影片">
+    <button class="nav-arrow next" id="next">›</button>
+  </section>
+  <section class="text-pane" id="textPane">
+    <span class="pagechip" id="chip">第 1 / 70 頁</span>
+    <h2 id="title"></h2>
+    <div id="body"></div>
+  </section>
+</main>
+
+<div class="filmstrip">
+  <div class="jump">
+    <span>跳頁</span>
+    <input id="jumpIn" type="number" min="1" max="70" value="1">
+    <span>/ 70</span>
+  </div>
+  <div class="strip-scroll" id="strip"></div>
+</div>
+
+<footer>臺北市立麗山高中 · <b>林獻升老師</b></footer>
+
+<!-- Fullscreen -->
+<div id="fs">
+  <button class="fs-arrow p" id="fsPrev">‹</button>
+  <img id="fsImg" src="" alt="">
+  <button class="fs-arrow n" id="fsNext">›</button>
+  <div class="fs-ui">
+    <button class="fs-btn" id="fsSpeak">🔊 朗讀旁白</button>
+    <button class="fs-btn" id="fsAuto">▶ 自動播放</button>
+    <button class="fs-btn" id="fsExit">✕ 離開全螢幕</button>
+  </div>
+  <div class="fs-count" id="fsCount"></div>
+</div>
+
+<script>
+const SLIDES = [{"n": 1, "title": "第 1 頁", "paras": ["這門課不作者模仿大自然的外形，更要帶大家從身邊的校園生物出發，把生活中的好奇心，一步步轉化為能動手驗證的探究與設計。在接下來的五個星期中，我們會一起經歷觀察、實驗、原型設計到發表的完整歷程。"]}, {"n": 2, "title": "第 2 頁", "paras": ["簡單來說，仿生科技是去理解生物在自然界中如何解決生存挑戰，再把這些精妙的構造或機制，轉化為我們的設計方案。我們不是要照抄生物的外形，而是要找出它背後「運作的原理」。"]}, {"n": 3, "title": "第 3 頁", "paras": ["在探究的路上，我們會遵循「觀察、提問、分析、設計與驗證」的思考路徑。在課堂上，我們非常強調每一階段的「證據」，唯有透過真實的數據與紀錄，我們的創意才能經得起檢驗。"]}, {"n": 4, "title": "第 4 頁", "paras": ["我們麗山高中得天獨厚，鄰近金面山保護區，豐富的校園生態就是我們最棒的實驗室。大家不需要去想那些遙不可及的抽象題目，只要留意每天走在校園裡看見的生物現象，就是最好的研究起點。"]}, {"n": 5, "title": "第 5 頁", "paras": ["校園裡的植物、昆蟲與微棲地，為了在環境中生存，各自發展出獨特的適應策略。當我們放慢腳步，會發現校園生態不只是背景，而是一個巨大的自然線索資料庫，正等著我們去挖掘。"]}, {"n": 6, "title": "第 6 頁", "paras": ["當大家在校園發現有趣的現象時，我們會引導你把這份好奇，改寫成「可以被測量、可以被比較」的探究問題。例如：這片葉子的表面構造，會如何影響水滴在上面的停留或流動？"]}, {"n": 7, "title": "第 7 頁", "paras": ["這五週的學習進程，我們會先從身邊常見的鬼針草、蓮葉效應、摺疊結構開始，打好探究與實作的基礎；後半段則會引導大家做自己的研究設計。每週都有一個實作挑戰，環環相扣，幫大家建立完整的研究能力。"]}, {"n": 8, "title": "第 8 頁", "paras": ["這張表呈現了我們這門課的設計全貌。我們不只要練習科學觀察與動手做，還包含團隊合作與表達溝通。在評量上，我們不只看最後的成果，更看重大家在過程中如何提出問題、設計實驗以及修正自己的想法。"]}, {"n": 9, "title": "第 9 頁", "paras": ["第一週，我們先從大家都看過的鬼針草開始。大家有沒有想過，為什麼鬼針草的種子能緊緊黏在我們的衣服上？這個看似微小的生活經驗，正是一窺生物「構造與功能」關係的絕佳入口。"]}, {"n": 10, "title": "第 10 頁", "paras": ["在科學探究中，我們不能只說它「很會黏」，而是要透過解剖顯微鏡去觀察果實末端微小的鉤狀構造，並分析它在不同布料上的附著情形。越是精準的觀察，後面做出的仿生設計才會越可靠。"]}, {"n": 11, "title": "第 11 頁", "paras": ["從鬼針草演變到魔鬼氈的發明，正是仿生學最經典的案例。大自然的構造給了我們靈感，但要變成實用的產品，我們還需要經過嚴謹的功能分析與重複測試，這就是從自然轉譯到科技的關鍵。"]}, {"n": 12, "title": "第 12 頁", "paras": ["我們會讓大家動手蒐集數據，比較各種附著構造在不同布料上的效果，並搜尋現有的生活應用。這樣能幫助大家把課堂上的發現，連結到材料科學、紡織或工程設計的真實世界中。"]}, {"n": 13, "title": "第 13 頁", "paras": ["第二週的挑戰，我們把焦點轉到植物的葉片。並不是每一種植物的葉子都具備極佳的排水性。我們將透過對照實驗，一起找出葉片表面特徵與水滴滾動行為之間的關聯。"]}, {"n": 14, "title": "第 14 頁", "paras": ["所謂的蓮葉效應，是科學家發現植物如何利用微米或奈米級的表面構造來達到自潔的效果。當水珠滾動時能順便帶走灰塵，這背後牽涉到葉表面的粗糙度、蠟質成分與物理學上的潤濕性原理。"]}, {"n": 15, "title": "第 15 頁", "paras": ["我們生態池旁就有很多合適的葉片標本。在進行野外採樣與觀察時，我們會特別強調「環境倫理」，尊重生物與棲地，只取最低限度的樣本，並詳實記錄採集的地點與環境變因。"]}, {"n": 16, "title": "第 16 頁", "paras": ["這張照片展示了我們的實驗過程。科學的說服力建立在「公平測試」之上。我們會引導大家學習如何嚴格控制實驗變因、留下量化紀錄，並根據實驗結果進行合理的推論。"]}, {"n": 17, "title": "第 17 頁", "paras": ["第三週，我們要挑戰「摺疊結構」。不論是在昆蟲的翅膀還是現代工程設計，都可以看到神奇的摺疊結構。我們會用一樣的材料，折出不同的形狀，測試它們在承受外力時，力學表現會有什麼有趣的變化。"]}, {"n": 18, "title": "第 18 頁", "paras": ["為了客觀比較不同的摺疊結構，我們必須固定紙張大小、載重方式與量測步驟。唯有設計出嚴謹的公平測試，我們手邊收集到的數據，才能真正支持我們對結構強度的判斷。"]}, {"n": 19, "title": "第 19 頁", "paras": ["在實作過程中，大家會經歷「動手做、測試、發現問題、再修正」的循環。這正是工程設計最迷人的地方：我們不要求一次就完美，而是透過每一次的失敗與修正，讓下一版設計變得更好。"]}, {"n": 20, "title": "第 20 頁", "paras": ["到了第四週，是我們的轉折點。我們要帶大家把前幾週零散的觀察與心得收束起來，聚焦成一項真正想探究的課題。幫助大家從直覺的「好有趣」，往前跨一步，思考「我該用什麼證據來回答這個問題」。"]}, {"n": 21, "title": "第 21 頁", "paras": ["我們常說一個好的研究題目，要包含明確的對象、能觀察的變因，以及能被檢驗的關係。我們會引導大家練習縮小問題範圍，讓研究在有限的時間與資源內，是可以被具體執行的。"]}, {"n": 22, "title": "第 22 頁", "paras": ["這是我們進行仿生分析的黃金三部曲：首先精準描述生物的「形態」，接著合理推論它的「生存功能」，最後才提出可能的「仿生應用」。這樣的研究路徑能確保我們的設計是有科學根據的，而不是憑空想像。"]}, {"n": 23, "title": "第 23 頁", "paras": ["我們來看看這款著名的掃雷工具 Mine Kafon。它的靈感其實來自沙漠中隨風滾動的蒲公英這類植物結構。設計師將其轉譯為清除地雷的滾球。這讓我們體認到，仿生設計不僅好玩，更可以拿來回應真實世界的社會問題。"]}, {"n": 24, "title": "第 24 頁", "paras": ["最後一週是大家的發表時間。一個好的研究方案，除了有創意，更要能讓別人聽得懂。我們會練習如何向台下交代清楚你的研究問題、實驗方法，以及這項設計在生活中的應用潛力。"]}, {"n": 25, "title": "第 25 頁", "paras": ["在麗山，成果發表從來就不是探究的終點，而是我們修正設計的起點。來自同學與老師的提問，是幫大家找出思考缺口的最好機會，促使我們把設計原型修改得更具體、更可行。"]}, {"n": 26, "title": "第 26 頁", "paras": ["我們希望大家帶走的，不只是幾個仿生小故事，而是藉由這門課，走過一次完整的科學探究循環——從觀察、提問、形成假說到動手實驗與分析。仿生是我們切入的主題，而科學探究的能力，才是大家可以帶走、受用無窮的工具。"]}, {"n": 27, "title": "第 27 頁", "paras": ["我們的評量兼顧了團隊合作與個人表現。小組成績佔 40%，看的是探究成果與團隊協作；個人成績佔 60%，著重在平時課堂參與、個人學習單以及最後的研究發表。我們希望確保每位同學在過程中都能有所成長。"]}, {"n": 28, "title": "第 28 頁", "paras": ["這門課在大家的三年學習地圖中，扮演著很關鍵的角色。我們希望引導大家從高一的領域探索出發，引發興趣後，在高二逐步走向生物專題研究，最後在高二下能有自己的專題成果發表。"]}, {"n": 29, "title": "第 29 頁", "paras": ["這是一份學長姐留下來的研究紀錄。真正的科學探究，不只是一張精美的海報，而是一連串紮實的觀察、數據測量、建模與分析的軌跡。我們會訓練大家，如何清晰呈現你從原始數據走到科學結論的推論歷程。"]}, {"n": 30, "title": "第 30 頁", "paras": ["這張照片是學長姐的研究作品。他們從分析蛇類的運動機制，設計出搜救機器人的雛形。這中間需要將生物的身體構造、力學限制與工程需求整合在一起，展現出非常精彩的跨領域思考。"]}, {"n": 31, "title": "第 31 頁", "paras": ["這個案例是有關植物卷鬚的探究。學長姐結合了外部形態的量測、內部組織的顯微切片觀察，以及基本的物理力學推論。更重要的是，他們學習如何將複雜的生物學資訊，轉化成聽眾一眼就能看懂的圖表與視覺呈現。"]}, {"n": 32, "title": "第 32 頁", "paras": ["這是有關植物葉片溝槽的研究。同學們從葉片的環境適應出發，分析葉表凹槽在排水與抗風上的功能。這展現了麗山學生如何將顯微構造、物理現象與植物的生存策略，組織成一個非常有邏輯的科學論述。"]}, {"n": 33, "title": "第 33 頁", "paras": ["走完這五週，我們希望大家帶走的，不只是幾項仿生科技的知識，而是重新看見自然的能力、動手探究的科學習慣，以及用證據去解決問題、轉化為創新設計的思考方式。"]}, {"n": 34, "title": "第 34 頁", "paras": ["最後，我們想邀請大家一起回到我們的校園：從觀察身邊一個真實的小問題開始，尋找大自然的解法，動手做個簡單的原型，並和大家分享。記住，任何有證據支持的創意，都有機會成為改變世界的新方案。"]}, {"n": 35, "title": "第 35 頁", "paras": ["如果你對世界充滿好奇、喜歡觀察，也願意動手解決問題，甚至想把自然的奧秘轉化為自己的專題研究，我們非常歡迎你選修這門『校園生物仿生科技』課程。期待我們在課堂上相見！"]}];
+const imgPath = n => `origin_image/slide_${String(n).padStart(2,'0')}.png`;
+let cur = 0;              // 0-indexed
+let autoTimer = null;     // inline autoplay
+let fsTimer = null;       // fullscreen autoplay
+
+const $ = id => document.getElementById(id);
+const mainImg=$('mainImg'), titleEl=$('title'), bodyEl=$('body'),
+      chip=$('chip'), strip=$('strip'), jumpIn=$('jumpIn'),
+      fsImg=$('fsImg'), fsCount=$('fsCount'), fs=$('fs'), badge=$('badge');
+
+// build thumbnails
+SLIDES.forEach((s,i)=>{
+  const d=document.createElement('div');
+  d.className='thumb'; d.dataset.i=i;
+  d.innerHTML=`<img loading="lazy" src="${imgPath(s.n)}"><span class="tn">${s.n}</span>`;
+  d.onclick=()=>{ go(i); };
+  strip.appendChild(d);
+});
+const thumbs=[...strip.children];
+
+function render(){
+  const s=SLIDES[cur];
+  mainImg.src=imgPath(s.n);
+  titleEl.textContent=s.title;
+  bodyEl.innerHTML=s.paras.map(p=>`<p>${p}</p>`).join('');
+  chip.textContent=`第 ${s.n} / 70 頁`;
+  jumpIn.value=s.n;
+  $('textPane').scrollTop=0;
+  thumbs.forEach((t,i)=>t.classList.toggle('active',i===cur));
+  const at=thumbs[cur];
+  if(at) at.scrollIntoView({inline:'center',block:'nearest'});
+  if(fs.classList.contains('show')){ fsImg.src=imgPath(s.n); fsCount.textContent=`${s.n} / 70`; }
+}
+function go(i){ cur=(i+SLIDES.length)%SLIDES.length; render(); if(narrating) speakCurrent(); }
+function nextS(){ go(cur+1); }
+function prevS(){ go(cur-1); }
+
+// ---- 旁白朗讀 (Web Speech API) ----
+let narrating=false, zhVoice=null, advanceTimer=null, allVoices=[];
+const synth=window.speechSynthesis;
+// 語音「自然度」評分：線上 Google、加強版、Siri、神經網路語音優先
+function voiceScore(v){
+  const n=(v.name||'')+' '+(v.voiceURI||''); let s=0;
+  if(/zh[-_]TW|zh[-_]Hant|cmn/i.test(v.lang)) s+=40;       // 繁中臺灣優先
+  else if(/^zh|zh[-_]CN|zh[-_]HK/i.test(v.lang)) s+=20;    // 其他中文次之
+  if(/google/i.test(n)) s+=30;                             // Chrome 線上 Google 語音最自然
+  if(/enhanced|premium|加強|進階|neural|natural/i.test(n)) s+=25;
+  if(/siri/i.test(n)) s+=20;
+  if(/美嘉|meijia|台湾|臺灣|taiwan/i.test(n)) s+=10;
+  return s;
+}
+function buildVoiceList(){
+  if(!synth) return;
+  allVoices=synth.getVoices();
+  // 只保留「Google 國語（臺灣）」語音
+  const gtw=allVoices.filter(v=>/google/i.test(v.name) && /zh[-_]TW|zh[-_]Hant|國語|臺灣|台灣/i.test((v.name||'')+' '+v.lang));
+  const sel=$('voiceSel');
+  sel.innerHTML='';
+  if(gtw.length){
+    gtw.forEach(v=>{
+      const o=document.createElement('option');
+      o.value=allVoices.indexOf(v);
+      o.textContent=`${v.name} (${v.lang}) ✨線上`;
+      sel.appendChild(o);
+    });
+    sel.value=allVoices.indexOf(gtw[0]); zhVoice=gtw[0];
+  }else{
+    // 找不到時給提示（多半是沒用 Chrome 或未連網），仍以系統預設繁中發音
+    const o=document.createElement('option');
+    o.value=''; o.textContent='找不到 Google 國語（臺灣）— 請用 Chrome 並連網';
+    sel.appendChild(o); zhVoice=null;
+  }
+}
+if(synth){
+  buildVoiceList();
+  synth.onvoiceschanged=buildVoiceList;   // 語音清單常延遲載入，載好再補上
+  $('voiceSel').addEventListener('change',()=>{
+    zhVoice=allVoices[parseInt($('voiceSel').value)]||null;
+    if(narrating) speakCurrent();          // 立即試聽新語音
+  });
+}
+// 將整頁各段切成短句（跳過標題），直接播放內容文字，
+// 短句可避開 Chrome 長語句會從頭重播的已知問題（造成標題重複）。
+function buildChunks(s){
+  const out=[];
+  [...s.paras].forEach(t=>{
+    (t||'').split(/(?<=[。！？!?；;：])/).forEach(p=>{ p=p.trim(); if(p) out.push(p); });
+  });
+  return out;
+}
+let speakGen=0;   // 世代編號，讓被取消的舊回呼失效，避免重播/重複
+function speakCurrent(){
+  if(!synth){ alert('您的瀏覽器不支援語音朗讀，請改用 Chrome 或 Edge。'); return; }
+  const gen=++speakGen;
+  synth.cancel(); clearTimeout(advanceTimer);
+  const chunks=buildChunks(SLIDES[cur]);
+  const rate=Math.min(2,Math.max(0.5,parseFloat($('rateIn').value)||0.95));
+  const pitch=Math.min(1.5,Math.max(0.5,parseFloat($('pitchIn').value)||1));
+  let i=0;
+  (function next(){
+    if(gen!==speakGen) return;                 // 已被新的朗讀取代
+    if(i>=chunks.length){                       // 本頁唸完
+      if(narrating && cur<SLIDES.length-1){ advanceTimer=setTimeout(()=>{ if(narrating && gen===speakGen) go(cur+1); },900); }
+      else if(narrating){ stopPlay(); }         // 最後一頁停止
+      return;
+    }
+    const u=new SpeechSynthesisUtterance(chunks[i]);
+    u.lang='zh-TW'; if(zhVoice) u.voice=zhVoice; u.rate=rate; u.pitch=pitch;
+    u.onend=()=>{ if(gen!==speakGen) return; i++;
+      // 句與句之間留一點自然停頓，聽起來比較像人在說話
+      const gap = /[。！？!?]$/.test(chunks[i-1]) ? 260 : 90;
+      setTimeout(()=>{ if(gen===speakGen) next(); }, gap);
+    };
+    u.onerror=()=>{};                           // 取消時的 error 忽略
+    synth.speak(u);
+  })();
+}
+// ---- 統一播放控制 ----
+// 模式一：勾選「朗讀完才換頁」→ 由旁白驅動，唸完整頁才換頁（不受秒數限制）
+// 模式二：取消勾選 → 依上方秒數固定換頁（無旁白）
+function secs(){ let v=parseInt($('secIn').value)||8; return Math.max(1,v)*1000; }
+function uiReset(){
+  $('autoBtn').classList.remove('on'); $('autoBtn').innerHTML='▶ 自動播放';
+  $('speakBtn').classList.remove('on'); $('speakBtn').innerHTML='🔊 朗讀旁白';
+  $('fsAuto').innerHTML='▶ 自動播放'; $('fsSpeak').innerHTML='🔊 朗讀旁白';
+  badge.classList.remove('show');
+}
+function stopPlay(){                     // 停止所有播放（計時＋旁白）
+  clearInterval(autoTimer); autoTimer=null;
+  narrating=false; if(synth) synth.cancel(); clearTimeout(advanceTimer);
+  uiReset();
+}
+function startTimer(){                   // 秒數驅動（無旁白）
+  stopPlay(); autoTimer=setInterval(nextS,secs());
+  $('autoBtn').classList.add('on'); $('autoBtn').innerHTML='⏸ 停止播放';
+  $('fsAuto').innerHTML='⏸ 停止播放';
+  badge.textContent='自動播放中…'; badge.classList.add('show');
+}
+function startNarrate(){                 // 旁白驅動：唸完才換頁
+  stopPlay(); narrating=true;
+  $('speakBtn').classList.add('on'); $('speakBtn').innerHTML='⏹ 停止朗讀';
+  $('autoBtn').classList.add('on'); $('autoBtn').innerHTML='⏸ 停止播放';
+  $('fsSpeak').innerHTML='⏹ 停止朗讀'; $('fsAuto').innerHTML='⏸ 停止播放';
+  badge.textContent='旁白朗讀中…'; badge.classList.add('show');
+  speakCurrent();
+}
+function isPlaying(){ return !!autoTimer || narrating; }
+function startPlay(){ $('waitSpeak').checked ? startNarrate() : startTimer(); }
+function togglePlay(){ isPlaying()?stopPlay():startPlay(); }
+
+$('autoBtn').onclick=togglePlay;
+$('fsAuto').onclick=togglePlay;
+$('speakBtn').onclick=()=>{ narrating?stopPlay():startNarrate(); };
+$('fsSpeak').onclick=()=>{ narrating?stopPlay():startNarrate(); };
+// 調整語速或音調時，若正在朗讀則即時套用到本頁
+$('rateIn').addEventListener('change',()=>{ if(narrating) speakCurrent(); });
+$('pitchIn').addEventListener('change',()=>{ if(narrating) speakCurrent(); });
+
+$('next').onclick=nextS; $('prev').onclick=prevS;
+$('fsNext').onclick=nextS; $('fsPrev').onclick=prevS;
+
+jumpIn.addEventListener('change',()=>{
+  let v=parseInt(jumpIn.value)||1; v=Math.max(1,Math.min(70,v)); go(v-1);
+});
+
+// ---- fullscreen ----
+function openFS(){
+  fs.classList.add('show'); render();
+  if(document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(()=>{});
+}
+function closeFS(){
+  fs.classList.remove('show');
+  if(document.fullscreenElement) document.exitFullscreen().catch(()=>{});
+}
+$('fsBtn').onclick=openFS; $('fsExit').onclick=closeFS;
+document.addEventListener('fullscreenchange',()=>{ if(!document.fullscreenElement && fs.classList.contains('show')) closeFS(); });
+
+// ---- theme ----
+$('themeBtn').onclick=()=>{
+  const h=document.documentElement, b=document.body;
+  const dark=b.getAttribute('data-theme')!=='dark';
+  b.setAttribute('data-theme',dark?'dark':'light');
+  h.setAttribute('data-theme',dark?'dark':'light');
+  $('themeBtn').innerHTML=dark?'☀️ 淺色':'🌙 深色';
+};
+// sync html attr initially
+document.documentElement.setAttribute('data-theme','light');
+
+// ---- keyboard ----
+document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'||e.key==='PageDown'){ nextS(); }
+  else if(e.key==='ArrowLeft'||e.key==='PageUp'){ prevS(); }
+  else if(e.key==='Escape'){ if(fs.classList.contains('show')) closeFS(); }
+  else if(e.key==='f'||e.key==='F'){ fs.classList.contains('show')?closeFS():openFS(); }
+});
+
+// ---- swipe (touch) on slide & fullscreen ----
+function addSwipe(el){
+  let x0=null;
+  el.addEventListener('touchstart',e=>{ x0=e.touches[0].clientX; },{passive:true});
+  el.addEventListener('touchend',e=>{
+    if(x0===null)return; const dx=e.changedTouches[0].clientX-x0;
+    if(Math.abs(dx)>45){ dx<0?nextS():prevS(); } x0=null;
+  },{passive:true});
+}
+addSwipe(document.querySelector('.slide-pane'));
+addSwipe(fs);
+
+// mouse wheel on filmstrip -> horizontal scroll
+strip.addEventListener('wheel',e=>{ if(e.deltaY){ strip.scrollLeft+=e.deltaY; e.preventDefault(); } },{passive:false});
+
+// 離開頁面時停止語音
+window.addEventListener('beforeunload',()=>{ if(synth) synth.cancel(); });
+
+render();
+</script>
+</body>
+</html>

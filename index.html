@@ -1,73 +1,2562 @@
 <!doctype html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="麗山高中高一領域探索：校園生物仿生科技課程。">
-  <title>向自然借一個答案｜仿生科技</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="麗山高中高一領域探索：校園生物仿生科技課程。向自然借一個答案，走一趟六週的仿生研究旅程。">
+  <title>向自然借一個答案｜校園生物仿生科技</title>
+  
+  <!-- Font Imports -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;600;700;900&display=swap" rel="stylesheet">
+  
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Serif+TC:wght@500;600;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap');
-    :root{--ink:#19382b;--moss:#315d3d;--lichen:#a8bd6a;--paper:#f2eee1;--sun:#edb94c;--clay:#bd5d35;--mist:#d7e1c6}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font-family:'Noto Sans TC',sans-serif;line-height:1.75}a{color:inherit}nav{position:absolute;z-index:4;width:100%;display:flex;justify-content:space-between;align-items:center;padding:28px 5vw;color:#f8f2df}.mark{font:500 12px 'DM Mono',monospace;letter-spacing:.14em}.mark b{display:inline-grid;place-items:center;width:27px;height:27px;border:1px solid #e6e9c5;border-radius:50%;margin-right:8px;font-weight:400}.nav-links{display:flex;gap:22px;font-size:.83rem;font-weight:700}.nav-links a{text-decoration:none}.hero{min-height:100svh;position:relative;display:grid;align-items:end;padding:120px 5vw 62px;overflow:hidden;background:#1a392a;color:#f8f2df}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#10271eee 6%,#10271e8d 47%,#10271e1c 77%),linear-gradient(0deg,#10271ed8,transparent 52%)}.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85) contrast(1.05)}.hero-copy{position:relative;z-index:1;max-width:820px}.eyebrow{font:500 12px 'DM Mono',monospace;letter-spacing:.14em;color:#d9e88d}.hero h1{font:900 clamp(3.8rem,10.5vw,10rem)/.92 'Noto Serif TC',serif;letter-spacing:-.09em;margin:20px 0 24px}.hero h1 em{font-style:normal;color:#d3e177}.hero p{max-width:540px;font-size:1.12rem;margin:0}.scroll{position:absolute;right:5vw;bottom:57px;z-index:1;writing-mode:vertical-rl;font:500 11px 'DM Mono',monospace;letter-spacing:.15em;color:#dfe7c0}.scroll:after{content:"↓";margin-top:10px}.intro{display:grid;grid-template-columns:minmax(250px,.82fr) minmax(320px,1.18fr);gap:9vw;padding:130px 9vw;align-items:center}.big-question{font:700 clamp(2.4rem,4.4vw,4.6rem)/1.27 'Noto Serif TC',serif;letter-spacing:-.06em;margin:0}.intro p{font-size:1.13rem}.under{display:inline;background:linear-gradient(transparent 67%,#d5e48c 0)}.field{background:var(--moss);color:#f8f5e9;padding:8vw 5vw;overflow:hidden}.field-head{display:grid;grid-template-columns:1fr 1fr;gap:30px;max-width:1080px;margin:0 auto 55px}.field h2{font:800 clamp(2.6rem,5vw,5rem)/1.05 'Noto Serif TC',serif;letter-spacing:-.07em;margin:10px 0}.field p{margin:0;align-self:end;color:#dce8ce}.field-photo{width:100%;max-height:660px;object-fit:cover;display:block;filter:saturate(.83)}.field-note{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:180px 1fr;gap:30px;padding:26px 0 0;border-bottom:1px solid #78917b}.field-note b{font:500 11px 'DM Mono',monospace;letter-spacing:.13em;color:#d8e78e}.field-note p{font:600 1.3rem 'Noto Serif TC',serif;color:#fff;margin:0 0 27px}.method{padding:130px 5vw 105px}.method-title{max-width:850px;margin:0 auto 60px;text-align:center}.method-title h2{font:800 clamp(2.8rem,5vw,5.4rem)/1.05 'Noto Serif TC',serif;letter-spacing:-.08em;margin:14px 0}.method-title p{margin:auto;max-width:550px;color:#5c7062}.steps{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{min-height:325px;padding:26px;border:1px solid #beccb1;position:relative;background:#f7f4e8}.step:nth-child(2){background:#dce7b7;transform:translateY(30px)}.step:nth-child(3){background:#f0c55d}.step-no{font:500 11px 'DM Mono',monospace}.step h3{font:800 2rem/1.2 'Noto Serif TC',serif;margin:68px 0 12px}.step p{font-size:.94rem;margin:0}.lab{padding:145px 5vw 120px;background:#e2e8d0;display:grid;grid-template-columns:1.2fr .8fr;gap:6vw;align-items:center}.lab-photos{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:end}.lab-photos img{width:100%;display:block;box-shadow:14px 16px 0 #f4f0df}.lab-photos img:first-child{margin-bottom:54px}.lab-text h2{font:800 clamp(2.5rem,4.2vw,4.5rem)/1.1 'Noto Serif TC',serif;letter-spacing:-.07em;margin:.2em 0}.lab-text p{font-size:1.07rem}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:25px}.tags span{border:1px solid var(--moss);border-radius:99px;padding:6px 13px;font:500 11px 'DM Mono',monospace}.weeks{background:#19382b;color:#f7f2df;padding:120px 5vw}.weeks header{display:flex;justify-content:space-between;align-items:end;gap:25px;max-width:1200px;margin:0 auto 45px}.weeks h2{font:800 clamp(2.5rem,5vw,5rem)/1.08 'Noto Serif TC',serif;letter-spacing:-.07em;margin:0}.weeks header p{max-width:360px;color:#c2d1b6;margin:0}.week-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid #6d8b75}.week{padding:22px 16px 10px;border-left:1px solid #6d8b75;min-height:282px}.week:last-child{border-right:1px solid #6d8b75}.week b{display:block;font:500 11px 'DM Mono',monospace;color:#d6e783}.week h3{font:700 1.15rem/1.4 'Noto Serif TC',serif;margin:38px 0 13px}.week p{font-size:.83rem;line-height:1.65;color:#c9d5c5}.outcome{padding:130px 5vw;display:grid;grid-template-columns:.9fr 1.1fr;gap:8vw;align-items:center}.outcome img{width:100%;height:500px;object-fit:cover;box-shadow:-20px 20px 0 var(--clay)}.outcome h2{font:800 clamp(2.5rem,4.7vw,5rem)/1.1 'Noto Serif TC',serif;letter-spacing:-.07em;margin:.25em 0}.rubric{border-top:2px solid var(--ink);margin-top:32px}.rubric div{padding:15px 0;border-bottom:1px solid #b6c2aa;display:flex;justify-content:space-between}.rubric b{font:500 12px 'DM Mono',monospace}.footer{background:#bd5d35;color:#fff7e7;padding:42px 5vw;display:flex;justify-content:space-between;gap:30px}.footer strong{font:700 1.2rem 'Noto Serif TC',serif}.footer small{font:400 11px 'DM Mono',monospace;letter-spacing:.05em}@media(max-width:760px){nav{padding-top:20px}.nav-links{display:none}.hero{min-height:780px}.intro,.field-head,.lab,.outcome{grid-template-columns:1fr;padding-left:7vw;padding-right:7vw}.intro{padding-top:85px;padding-bottom:85px}.field{padding:80px 7vw}.field-note{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.step:nth-child(2){transform:none}.lab{padding-top:90px;padding-bottom:90px}.weeks{padding:85px 7vw}.weeks header{display:block}.weeks header p{margin-top:18px}.week-grid{grid-template-columns:repeat(2,1fr)}.week{min-height:210px}.outcome{padding-top:85px;padding-bottom:85px}.outcome img{height:360px}.footer{display:block}.footer p{margin-top:20px}}@media(max-width:420px){.week-grid{grid-template-columns:1fr}.hero h1{font-size:4rem}}
-    .archive{padding:120px 5vw;background:#f7f4e8}.archive-head{max-width:1000px;margin:0 auto 58px;display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:end}.archive-head h2{font:800 clamp(2.7rem,5vw,5.5rem)/1.05 'Noto Serif TC',serif;letter-spacing:-.08em;margin:.2em 0}.archive-head p{margin:0;color:#587061}.chapter-band{max-width:1120px;margin:0 auto 76px;border-top:2px solid var(--ink)}.chapter-band>header{padding:25px 0 30px;display:flex;justify-content:space-between;align-items:baseline;gap:24px}.chapter-band>header h3{font:700 1.75rem 'Noto Serif TC',serif;margin:0}.chapter-band>header span{font:500 11px 'DM Mono',monospace;color:#7a8c79}.page-stream{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#bfcbb6}.page-note{background:#f7f4e8;min-height:238px;padding:23px 22px 20px;display:flex;flex-direction:column;transition:background .25s,transform .25s}.page-note:hover{background:#e2edbc;transform:translateY(-5px)}.page-note.with-photo{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;padding:0;overflow:hidden}.page-note.with-photo img{width:100%;height:100%;object-fit:cover;min-height:270px;order:2}.page-note.with-photo .note-copy{padding:27px 23px}.page-no{font:500 11px 'DM Mono',monospace;letter-spacing:.1em;color:#6c806e}.page-note h4{font:700 1.35rem/1.35 'Noto Serif TC',serif;margin:34px 0 10px}.page-note.with-photo h4{margin-top:30px}.page-note p{font-size:.9rem;line-height:1.7;margin:0;color:#385244}.page-note .source{margin-top:auto;padding-top:17px;font:500 10px 'DM Mono',monospace;color:#788970}.plan-sheet{max-width:1120px;margin:0 auto;background:#1e3e2e;color:#f6f1df;padding:58px;display:grid;grid-template-columns:.85fr 1.15fr;gap:60px}.plan-sheet h2{font:800 clamp(2.2rem,4vw,4rem)/1.13 'Noto Serif TC',serif;letter-spacing:-.06em;margin:.3em 0}.plan-sheet p{color:#d7e1ce}.plan-list{border-top:1px solid #78907b}.plan-list div{display:grid;grid-template-columns:150px 1fr;gap:15px;border-bottom:1px solid #78907b;padding:15px 0;font-size:.92rem}.plan-list b{color:#d5e67e;font:500 11px 'DM Mono',monospace;letter-spacing:.08em}.competencies{max-width:1120px;margin:76px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.competency{padding:23px;background:#dde8bd}.competency:nth-child(2){background:#efd28a}.competency:nth-child(3){background:#d5e1d0}.competency b{display:block;font:500 11px 'DM Mono',monospace;margin-bottom:38px}.competency h3{font:700 1.4rem 'Noto Serif TC',serif;margin:0 0 8px}.competency p{font-size:.88rem;margin:0}.archive-closer{max-width:1120px;margin:76px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.archive-closer img{width:100%;max-height:440px;object-fit:cover}.archive-closer h2{font:800 clamp(2.3rem,4.3vw,4.4rem)/1.12 'Noto Serif TC',serif;letter-spacing:-.07em;margin:.2em 0}@media(max-width:760px){.archive{padding:85px 7vw}.archive-head,.plan-sheet,.archive-closer{grid-template-columns:1fr}.page-stream{grid-template-columns:1fr}.page-note.with-photo{grid-column:auto;grid-template-columns:1fr}.page-note.with-photo img{order:0;min-height:220px}.plan-sheet{padding:35px 26px}.plan-list div{grid-template-columns:1fr}.competencies{grid-template-columns:1fr}.chapter-band>header{display:block}.chapter-band>header span{display:block;margin-top:10px}}
+    /* ----------------------------------------------------
+       Design System & Tokens
+       ---------------------------------------------------- */
+    :root {
+      /* Light Mode Palette (Nature & Paper Paperwork) */
+      --bg-base: #f6f3eb;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #ece8dd;
+      --border-color: #cbd5c0;
+      
+      --text-main: #0c2017;
+      --text-muted: #4e6558;
+      --text-on-dark: #f8f6f0;
+      
+      --color-primary: #1e3f20;      /* Forest Green */
+      --color-primary-light: #2d5e31;
+      --color-secondary: #a2b767;    /* Lichen Green */
+      --color-accent: #c85a26;       /* Terracotta Orange */
+      --color-accent-light: #e5753f;
+      --color-yellow: #dfa72c;       /* Autumn Yellow */
+      --color-highlight: #d1e285;
+      
+      --shadow-sm: 0 2px 8px rgba(12, 32, 23, 0.04);
+      --shadow-md: 0 8px 24px rgba(12, 32, 23, 0.08);
+      --shadow-lg: 0 16px 40px rgba(12, 32, 23, 0.12);
+      --shadow-glow: 0 0 15px rgba(162, 183, 103, 0.4);
+      
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 24px;
+      --transition-normal: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+      --transition-slow: 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    body.dark-mode {
+      /* Dark Mode Palette (Bio-Tech Darkness) */
+      --bg-base: #08130e;
+      --bg-surface: #0e2017;
+      --bg-surface-alt: #142e21;
+      --border-color: #214b35;
+      
+      --text-main: #e2ede7;
+      --text-muted: #819b8e;
+      --text-on-dark: #f8f6f0;
+      
+      --color-primary: #8ce3b3;      /* Neon Emerald */
+      --color-primary-light: #b3f2ce;
+      --color-secondary: #58876c;
+      --color-accent: #e5753f;       /* Vivid Orange */
+      --color-accent-light: #ff9d6e;
+      --color-yellow: #f2c154;
+      --color-highlight: #467057;
+      
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+      --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.6);
+      --shadow-glow: 0 0 20px rgba(140, 227, 179, 0.3);
+    }
+
+    /* ----------------------------------------------------
+       Base Elements
+       ---------------------------------------------------- */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+    
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      font-family: 'Noto Sans TC', sans-serif;
+      line-height: 1.8;
+      overflow-x: hidden;
+      transition: background-color var(--transition-normal), color var(--transition-normal);
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Noto Serif TC', serif;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color var(--transition-normal);
+    }
+
+    /* Scrollbar Style */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-base);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--border-color);
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--color-secondary);
+    }
+
+    /* Scroll Reveal Classes */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity var(--transition-slow), transform var(--transition-slow);
+    }
+    
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Container */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Badge & Eyebrow */
+    .eyebrow {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      font-weight: 500;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: var(--radius-sm);
+      font-weight: 500;
+      cursor: pointer;
+      transition: all var(--transition-normal);
+      border: none;
+      font-size: 0.95rem;
+    }
+
+    .btn-primary {
+      background-color: var(--color-primary);
+      color: var(--bg-base);
+    }
+    body.dark-mode .btn-primary {
+      background-color: var(--color-primary);
+      color: #08130e;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-glow);
+      filter: brightness(1.1);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+    }
+    .btn-outline:hover {
+      background-color: var(--bg-surface-alt);
+      border-color: var(--text-main);
+    }
+
+    /* ----------------------------------------------------
+       Navigation Bar
+       ---------------------------------------------------- */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 5vw;
+      background-color: rgba(246, 243, 235, 0.85);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(203, 213, 192, 0.3);
+      transition: background-color var(--transition-normal), border-color var(--transition-normal);
+    }
+    body.dark-mode nav {
+      background-color: rgba(8, 19, 14, 0.85);
+      border-bottom: 1px solid rgba(33, 75, 53, 0.3);
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      font-family: 'DM Mono', monospace;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+    }
+    .nav-brand b {
+      display: inline-grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border: 2px solid var(--color-accent);
+      border-radius: 50%;
+      margin-right: 12px;
+      font-weight: 700;
+      color: var(--color-accent);
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .nav-links a:hover {
+      color: var(--color-accent);
+    }
+
+    .theme-toggle-btn {
+      background: none;
+      border: 1px solid var(--border-color);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--text-main);
+      transition: all var(--transition-normal);
+    }
+    .theme-toggle-btn:hover {
+      border-color: var(--text-main);
+      background-color: var(--bg-surface-alt);
+      transform: scale(1.05);
+    }
+
+    /* ----------------------------------------------------
+       Hero Section
+       ---------------------------------------------------- */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: 80px;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(0.7) contrast(1.1) brightness(0.65);
+      transition: transform var(--transition-slow);
+    }
+    .hero:hover .hero-bg img {
+      transform: scale(1.03);
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(5, 20, 13, 0.94) 8%, rgba(5, 20, 13, 0.76) 51%, rgba(5, 20, 13, 0.38) 100%),
+                  linear-gradient(0deg, rgba(5, 20, 13, 0.86) 0%, rgba(5, 20, 13, 0.08) 68%);
+      z-index: 2;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      color: var(--text-on-dark);
+      max-width: 900px;
+      padding: 0 40px;
+    }
+    .hero-content .eyebrow {
+      color: #d9ed9b;
+      font-weight: 700;
+      text-shadow: 0 1px 12px rgba(0,0,0,.7);
+    }
+    .hero h1 {
+      font-size: clamp(3rem, 7vw, 6.5rem);
+      line-height: 1.05;
+      font-weight: 900;
+      margin: 16px 0 28px;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: #d9ed9b;
+      text-shadow: 0 2px 18px rgba(0,0,0,.65);
+    }
+    body.dark-mode .hero h1 em {
+      color: #d9ed9b;
+    }
+    .hero p {
+      font-size: 1.25rem;
+      max-width: 600px;
+      line-height: 1.7;
+      opacity: 0.9;
+      margin-bottom: 40px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-family: 'DM Mono', monospace;
+      font-size: 0.9rem;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      padding-top: 24px;
+    }
+    .hero-meta span b {
+      color: #d9ed9b;
+      font-weight: 700;
+      text-shadow: 0 1px 9px rgba(0,0,0,.72);
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 40px;
+      right: 5vw;
+      z-index: 3;
+      color: var(--text-on-dark);
+      writing-mode: vertical-rl;
+      font-family: 'DM Mono', monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      opacity: 0.7;
+      animation: bounce 2s infinite;
+    }
+    .scroll-indicator::after {
+      content: "↓";
+      margin-top: 12px;
+      font-size: 1rem;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(10px); }
+    }
+
+    /* ----------------------------------------------------
+       Intro Section
+       ---------------------------------------------------- */
+    .intro {
+      padding: 140px 0;
+      position: relative;
+    }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .big-question {
+      font-size: clamp(2.2rem, 4.5vw, 4rem);
+      line-height: 1.2;
+      color: var(--text-main);
+    }
+    .big-question span {
+      position: relative;
+      z-index: 1;
+    }
+    .big-question span::after {
+      content: "";
+      position: absolute;
+      bottom: 8px;
+      left: 0;
+      width: 100%;
+      height: 16px;
+      background-color: var(--color-highlight);
+      z-index: -1;
+      opacity: 0.7;
+      transition: background-color var(--transition-normal);
+    }
+    body.dark-mode .big-question span::after {
+      background-color: #1e3f20;
+    }
+    
+    .intro-copy p {
+      font-size: 1.15rem;
+      margin-bottom: 24px;
+      color: var(--text-muted);
+    }
+    .intro-copy p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* ----------------------------------------------------
+       Philosophy (Green-Hand-Brain) Section
+       ---------------------------------------------------- */
+    .philosophy {
+      padding: 120px 0;
+      background-color: var(--bg-surface-alt);
+      transition: background-color var(--transition-normal);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 70px;
+    }
+    .section-header h2 {
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      margin-top: 8px;
+      line-height: 1.2;
+    }
+    .section-header p {
+      color: var(--text-muted);
+      margin-top: 16px;
+      font-size: 1.1rem;
+    }
+
+    .philosophy-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .philosophy-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 40px;
+      transition: all var(--transition-normal);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+    .philosophy-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background-color: var(--border-color);
+      transition: background-color var(--transition-normal);
+    }
+    .philosophy-card:nth-child(1)::before { background-color: var(--color-primary); }
+    .philosophy-card:nth-child(2)::before { background-color: var(--color-accent); }
+    .philosophy-card:nth-child(3)::before { background-color: var(--color-yellow); }
+
+    .philosophy-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--color-primary);
+    }
+
+    .philosophy-icon {
+      font-size: 2.5rem;
+      margin-bottom: 28px;
+    }
+    .philosophy-card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 16px;
+    }
+    .philosophy-card p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      line-height: 1.7;
+    }
+
+    .philosophy-card .card-number {
+      position: absolute;
+      right: 30px;
+      bottom: 20px;
+      font-family: 'DM Mono', monospace;
+      font-size: 3.5rem;
+      font-weight: 700;
+      opacity: 0.05;
+      color: var(--text-main);
+      transition: opacity var(--transition-normal);
+    }
+    .philosophy-card:hover .card-number {
+      opacity: 0.12;
+    }
+
+    /* ----------------------------------------------------
+       Six-Week Timeline Section
+       ---------------------------------------------------- */
+    .weeks-section {
+      padding: 140px 0;
+    }
+    
+    .timeline-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      position: relative;
+      padding-left: 40px;
+    }
+    .timeline-container::before {
+      content: "";
+      position: absolute;
+      left: 10px;
+      top: 20px;
+      bottom: 20px;
+      width: 2px;
+      background-color: var(--border-color);
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 50px;
+    }
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -40px;
+      top: 6px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: var(--bg-base);
+      border: 4px solid var(--color-primary);
+      z-index: 2;
+      transition: transform var(--transition-normal), background-color var(--transition-normal);
+    }
+    .timeline-item:hover .timeline-dot {
+      transform: scale(1.2);
+      background-color: var(--color-primary);
+    }
+
+    .timeline-content {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 30px 40px;
+      cursor: pointer;
+      transition: all var(--transition-normal);
+      box-shadow: var(--shadow-sm);
+    }
+    .timeline-content:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--color-secondary);
+      transform: translateX(4px);
+    }
+
+    .timeline-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .timeline-title-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+    }
+    .timeline-week {
+      font-family: 'DM Mono', monospace;
+      font-weight: 500;
+      color: var(--color-accent);
+      font-size: 1.1rem;
+    }
+    .timeline-content h3 {
+      font-size: 1.45rem;
+    }
+    .timeline-summary {
+      color: var(--text-muted);
+      margin-top: 12px;
+      font-size: 1.05rem;
+    }
+
+    .timeline-expand-btn {
+      background: none;
+      border: none;
+      color: var(--color-primary);
+      font-family: 'DM Mono', monospace;
+      font-weight: 500;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .timeline-expand-btn::after {
+      content: "展開 +";
+      transition: content var(--transition-normal);
+    }
+    .timeline-item.active .timeline-expand-btn::after {
+      content: "收合 -";
+    }
+
+    .timeline-details {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height var(--transition-slow);
+    }
+    .timeline-item.active .timeline-details {
+      max-height: 800px;
+      margin-top: 30px;
+      border-top: 1px dashed var(--border-color);
+      padding-top: 24px;
+    }
+
+    .sessions-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+    .session-col {
+      background-color: var(--bg-surface-alt);
+      border-radius: var(--radius-sm);
+      padding: 18px;
+    }
+    .session-col h4 {
+      font-size: 0.95rem;
+      font-family: 'Noto Sans TC', sans-serif;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--color-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .session-col h4 span {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.8rem;
+      background-color: rgba(30, 63, 32, 0.1);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    body.dark-mode .session-col h4 span {
+      background-color: rgba(140, 227, 179, 0.15);
+      color: var(--color-primary);
+    }
+    .session-col p {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    .assignment-box {
+      background-color: rgba(200, 90, 38, 0.06);
+      border-left: 4px solid var(--color-accent);
+      padding: 16px 20px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+    .assignment-box h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--color-accent);
+      margin-bottom: 4px;
+    }
+    .assignment-box p {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    /* ----------------------------------------------------
+       Slide Explorer (PPTX 放映室)
+       ---------------------------------------------------- */
+    .slide-section {
+      padding: 140px 0;
+      background-color: var(--bg-surface-alt);
+      transition: background-color var(--transition-normal);
+    }
+
+    .slide-viewer {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .slide-display-pane {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .slide-canvas {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16/9;
+      background-color: #000;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-color);
+    }
+    .slide-canvas img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      transition: opacity 0.25s ease-in-out;
+    }
+    .slide-canvas.loading img {
+      opacity: 0.3;
+    }
+
+    .slide-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+    }
+    
+    .slide-navigation {
+      display: flex;
+      gap: 12px;
+    }
+    .btn-nav {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--text-main);
+      font-weight: bold;
+      transition: all var(--transition-normal);
+    }
+    .btn-nav:hover {
+      background-color: var(--color-primary);
+      color: var(--bg-base);
+      border-color: var(--color-primary);
+    }
+    body.dark-mode .btn-nav:hover {
+      color: #08130e;
+    }
+
+    .slide-counter {
+      font-family: 'DM Mono', monospace;
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    /* TTS Audio Controls */
+    .tts-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background-color: var(--bg-surface-alt);
+      padding: 6px 16px;
+      border-radius: 24px;
+      border: 1px solid var(--border-color);
+    }
+    .btn-audio {
+      background: none;
+      border: none;
+      color: var(--color-accent);
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 8px;
+      border-radius: var(--radius-sm);
+      transition: background-color var(--transition-normal);
+    }
+    .btn-audio:hover {
+      background-color: rgba(200, 90, 38, 0.1);
+    }
+    .btn-audio svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+    
+    .tts-speed-select {
+      background: transparent;
+      border: none;
+      font-family: 'DM Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding-right: 4px;
+      outline: none;
+    }
+
+    /* Description Pane */
+    .slide-info-pane {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      border-left: 1px solid var(--border-color);
+      padding-left: 40px;
+    }
+
+    .slide-meta-top {
+      margin-bottom: 24px;
+    }
+    .slide-meta-top .slide-chapter-tag {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.8rem;
+      background-color: var(--bg-surface-alt);
+      color: var(--color-primary);
+      padding: 4px 10px;
+      border-radius: 20px;
+      border: 1px solid var(--border-color);
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+    .slide-info-pane h3 {
+      font-size: 1.8rem;
+      line-height: 1.3;
+      margin-bottom: 16px;
+      color: var(--text-main);
+    }
+    
+    .slide-desc-content {
+      font-size: 1rem;
+      line-height: 1.75;
+      color: var(--text-muted);
+      overflow-y: auto;
+      max-height: 220px;
+      padding-right: 10px;
+      margin-bottom: 24px;
+    }
+
+    .slide-extra-info {
+      border-top: 1px dashed var(--border-color);
+      padding-top: 20px;
+    }
+    .slide-extra-info h4 {
+      font-size: 0.95rem;
+      color: var(--color-accent);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .slide-extra-info p {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    /* Slide Filmstrip (Thumbnails) */
+    .slide-filmstrip-container {
+      margin-top: 32px;
+      position: relative;
+    }
+    .slide-filmstrip {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      padding: 10px 4px 20px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+    }
+    
+    .slide-thumb {
+      flex: 0 0 120px;
+      aspect-ratio: 16/9;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 2px solid var(--border-color);
+      cursor: pointer;
+      opacity: 0.5;
+      transition: all var(--transition-normal);
+      scroll-snap-align: start;
+      background-color: #000;
+    }
+    .slide-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .slide-thumb:hover {
+      opacity: 0.8;
+      transform: translateY(-2px);
+    }
+    .slide-thumb.active {
+      opacity: 1;
+      border-color: var(--color-accent);
+      box-shadow: 0 4px 12px rgba(200, 90, 38, 0.2);
+      transform: translateY(-2px);
+    }
+
+    /* ----------------------------------------------------
+       Pathway Section (專題研究銜接路徑地圖)
+       ---------------------------------------------------- */
+    .pathway-section {
+      padding: 140px 0;
+    }
+    
+    .pathway-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    /* Interactive Map using SVG */
+    .pathway-map {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+    .pathway-map svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .map-path {
+      fill: none;
+      stroke: var(--border-color);
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 8 8;
+      animation: dash 30s linear infinite;
+    }
+    
+    .map-path-active {
+      fill: none;
+      stroke: var(--color-primary);
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      opacity: 0.8;
+    }
+
+    @keyframes dash {
+      to {
+        stroke-dashoffset: -1000;
+      }
+    }
+
+    .map-node {
+      cursor: pointer;
+      transition: transform var(--transition-normal);
+    }
+    .map-node circle {
+      fill: var(--bg-surface);
+      stroke: var(--border-color);
+      stroke-width: 4;
+      transition: all var(--transition-normal);
+    }
+    .map-node text {
+      font-family: 'Noto Sans TC', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      fill: var(--text-main);
+      text-anchor: middle;
+      pointer-events: none;
+      transition: fill var(--transition-normal);
+    }
+    
+    /* Active Node Styles */
+    .map-node.active circle {
+      stroke: var(--color-primary);
+      fill: var(--color-primary);
+      filter: drop-shadow(0px 0px 8px var(--color-primary));
+    }
+    .map-node.active text {
+      fill: var(--bg-surface);
+    }
+    body.dark-mode .map-node.active text {
+      fill: #08130e;
+    }
+    
+    .map-node:hover circle {
+      transform: scale(1.1);
+      stroke: var(--color-accent);
+    }
+
+    /* Node Details Display Card */
+    .node-details-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-md);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      transition: all var(--transition-normal);
+    }
+    
+    .node-details-card h3 {
+      font-size: 1.8rem;
+      color: var(--color-primary);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .node-details-card .node-tag {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.85rem;
+      color: var(--color-accent);
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+    .node-details-card p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      line-height: 1.75;
+      margin-bottom: 24px;
+    }
+    .node-features {
+      list-style: none;
+    }
+    .node-features li {
+      position: relative;
+      padding-left: 24px;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+    .node-features li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--color-accent);
+      font-weight: bold;
+    }
+
+    /* ----------------------------------------------------
+       Assessment Section (評量規準)
+       ---------------------------------------------------- */
+    .assessment-section {
+      padding: 140px 0;
+      background-color: var(--bg-surface-alt);
+      transition: background-color var(--transition-normal);
+    }
+
+    .assessment-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    /* Dynamic SVG Donut Chart */
+    .chart-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+    
+    .donut-chart {
+      width: 280px;
+      height: 280px;
+      transform: rotate(-90deg);
+    }
+    .donut-segment {
+      fill: none;
+      stroke-width: 32;
+      cursor: pointer;
+      transition: stroke-width var(--transition-normal), filter var(--transition-normal);
+    }
+    
+    /* Chart segments coloring */
+    .segment-individual {
+      stroke: var(--color-primary);
+      stroke-dasharray: 60 100; /* 60% */
+      stroke-dashoffset: 0;
+    }
+    .segment-group {
+      stroke: var(--color-accent);
+      stroke-dasharray: 40 100; /* 40% */
+      stroke-dashoffset: -60;
+    }
+
+    .donut-segment:hover {
+      stroke-width: 38;
+      filter: drop-shadow(0 0 8px rgba(0,0,0,0.15));
+    }
+    body.dark-mode .donut-segment:hover {
+      filter: drop-shadow(0 0 8px rgba(255,255,255,0.1));
+    }
+    
+    .donut-segment.active {
+      stroke-width: 40;
+    }
+
+    .chart-center-text {
+      position: absolute;
+      text-align: center;
+      pointer-events: none;
+    }
+    .chart-center-text .percent {
+      font-family: 'DM Mono', monospace;
+      font-size: 3rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--text-main);
+    }
+    .chart-center-text .label {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    /* Assessment Rubric Display */
+    .rubric-panel {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .rubric-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    .rubric-header h3 {
+      font-size: 1.7rem;
+      color: var(--text-main);
+    }
+    .rubric-header span {
+      font-family: 'DM Mono', monospace;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--color-accent);
+    }
+
+    .rubric-items-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .rubric-card {
+      background-color: var(--bg-surface-alt);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      border-left: 4px solid var(--color-primary);
+      transition: all var(--transition-normal);
+    }
+    .rubric-card.accent-border {
+      border-left-color: var(--color-accent);
+    }
+    .rubric-card:hover {
+      transform: translateX(4px);
+    }
+    
+    .rubric-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+    .rubric-card h4 {
+      font-size: 1.1rem;
+      font-family: 'Noto Sans TC', sans-serif;
+      font-weight: 700;
+    }
+    .rubric-card .weight-tag {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.9rem;
+      font-weight: 700;
+      background-color: rgba(12, 32, 23, 0.05);
+      color: var(--text-main);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    body.dark-mode .rubric-card .weight-tag {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: var(--text-muted);
+    }
+    .rubric-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* ----------------------------------------------------
+       Footer Section
+       ---------------------------------------------------- */
+    footer {
+      background-color: var(--bg-surface-alt);
+      border-top: 1px solid var(--border-color);
+      padding: 60px 0;
+      transition: background-color var(--transition-normal), border-color var(--transition-normal);
+    }
+    
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 32px;
+    }
+
+    .footer-logo {
+      display: flex;
+      flex-direction: column;
+    }
+    .footer-logo strong {
+      font-family: 'Noto Serif TC', serif;
+      font-size: 1.3rem;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+    .footer-logo span {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.8rem;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .footer-info {
+      text-align: right;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    .footer-info p {
+      margin-bottom: 4px;
+    }
+    .footer-info small {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+    }
+
+    /* ----------------------------------------------------
+       Responsive Web Design (RWD)
+       ---------------------------------------------------- */
+    @media (max-width: 1024px) {
+      .slide-viewer {
+        grid-template-columns: 1fr;
+        padding: 30px;
+      }
+      .slide-info-pane {
+        border-left: none;
+        border-top: 1px solid var(--border-color);
+        padding-left: 0;
+        padding-top: 30px;
+        min-height: auto;
+      }
+      .slide-desc-content {
+        max-height: 150px;
+      }
+      .pathway-grid {
+        grid-template-columns: 1fr;
+      }
+      .node-details-card {
+        padding: 30px;
+      }
+      .assessment-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        padding: 15px 5vw;
+      }
+      .nav-links {
+        display: none; /* Mobile menu collapsed for simplicity */
+      }
+      
+      .hero {
+        min-height: 85vh;
+      }
+      .hero-content {
+        padding: 0 16px;
+      }
+      .hero h1 {
+        font-size: 2.8rem;
+      }
+      
+      .intro {
+        padding: 80px 0;
+      }
+      .intro-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      
+      .philosophy {
+        padding: 80px 0;
+      }
+      .philosophy-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      
+      .weeks-section {
+        padding: 80px 0;
+      }
+      .timeline-container {
+        padding-left: 30px;
+      }
+      .timeline-container::before {
+        left: 6px;
+      }
+      .timeline-dot {
+        left: -32px;
+        width: 18px;
+        height: 18px;
+        top: 6px;
+      }
+      .timeline-content {
+        padding: 20px 24px;
+      }
+      .sessions-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      
+      .slide-section {
+        padding: 80px 0;
+      }
+      .slide-viewer {
+        padding: 20px;
+      }
+      
+      .pathway-section {
+        padding: 80px 0;
+      }
+      .assessment-section {
+        padding: 80px 0;
+      }
+      
+      .footer-grid {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+      }
+      .footer-info {
+        text-align: left;
+      }
+    }
+    /* 35-page course introduction embed */
+    .hero-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.hero-link{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid rgba(235,244,190,.8);border-radius:4px;background:rgba(13,37,25,.55);color:#fff;text-decoration:none;font-size:.9rem;font-weight:700;transition:transform .2s,background .2s}.hero-link:hover{transform:translateY(-3px);background:rgba(65,105,61,.9);color:#fff}.hero-link.video{border-color:#f3c56d}.gpt-deck-section{padding:110px 0;background:var(--bg-surface-alt)}.gpt-deck-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:32px}.gpt-deck-heading p{max-width:440px;color:var(--text-muted);margin:0}.gpt-deck-frame{display:block;width:100%;height:min(72vw,920px);min-height:650px;border:1px solid var(--border-color);border-radius:var(--radius-lg);background:#f7f6ef;box-shadow:var(--shadow-lg)}.gpt-deck-note{margin-top:16px;font-size:.9rem;color:var(--text-muted)}.gpt-deck-note a{color:var(--color-primary-light);font-weight:700;text-decoration:underline}@media(max-width:768px){.gpt-deck-section{padding:78px 0}.gpt-deck-heading{display:block}.gpt-deck-heading p{margin-top:16px}.gpt-deck-frame{height:760px;min-height:0;border-radius:var(--radius-md)}}
   </style>
 </head>
 <body>
-  <nav><div class="mark"><b>LS</b>BIOLOGY FIELD NOTES</div><div class="nav-links"><a href="#field">從校園開始</a><a href="#method">怎麼學</a><a href="#weeks">六週旅程</a><a href="#outcome">最後的作品</a></div></nav>
-  <header class="hero"><img class="hero-photo" src="assets/media/image14.jpg" alt="麗山高中校園生態池"><div class="hero-copy"><div class="eyebrow">115 學年度 · 高一領域探索 · 1 學分</div><h1>向自然<br>借一個<em>答案</em></h1><p>不從課本的最後一頁開始，而是從校園的一片葉、一顆種子、一滴水開始。觀察、實驗、再設計——這是麗山高中的仿生科技課。</p></div><div class="scroll">SCROLL TO EXPLORE</div></header>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-brand"><b>LS</b>BIOLOGY FIELD NOTES</div>
+    <div class="nav-menu">
+      <div class="nav-links">
+        <a href="#philosophy">核心理念</a>
+        <a href="#weeks">六週規劃</a>
+        <a href="#slides">簡報放映室</a>
+        <a href="#gpt-deck">35 頁課程簡介</a>
+        <a href="#pathway">修業路徑</a>
+        <a href="#assessment">評量方式</a>
+      </div>
+      <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="切換亮暗模式" title="切換亮暗模式">
+        <!-- Sun Icon (shown in dark mode) -->
+        <svg class="sun-icon" style="display:none; width: 20px; height: 20px; fill: currentColor;" viewBox="0 0 20 20"><path d="M10 15a5 5 0 110-10 5 5 0 010 10zm0-1.5a3.5 3.5 0 100-7 3.5 3.5 0 000 7zm0-10a.75.75 0 01.75.75v1.5a.75.75 0 01-1.5 0v-1.5A.75.75 0 0110 3.5zm0 11.5a.75.75 0 01.75.75v1.5a.75.75 0 01-1.5 0v-1.5a.75.75 0 01.75-.75zm-6.5-5a.75.75 0 01.75-.75h1.5a.75.75 0 010 1.5H4.25a.75.75 0 01-.75-.75zm11.5 0a.75.75 0 01.75-.75h1.5a.75.75 0 010 1.5h-1.5a.75.75 0 01-.75-.75zM5.4 5.4a.75.75 0 011.06 0l1.06 1.06a.75.75 0 01-1.06 1.06L5.4 6.46a.75.75 0 010-1.06zm9.2 9.2a.75.75 0 011.06 0l1.06 1.06a.75.75 0 11-1.06 1.06l-1.06-1.06a.75.75 0 010-1.06zm-9.2 0a.75.75 0 010-1.06l1.06-1.06a.75.75 0 111.06 1.06l-1.06 1.06a.75.75 0 01-1.06 0zm9.2-9.2a.75.75 0 010-1.06l1.06-1.06a.75.75 0 111.06 1.06l-1.06 1.06a.75.75 0 01-1.06 0z"/></svg>
+        <!-- Moon Icon (shown in light mode) -->
+        <svg class="moon-icon" style="width: 20px; height: 20px; fill: currentColor;" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-bg">
+      <img src="assets/media/image14.jpg" alt="麗山高中生態池">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="eyebrow reveal">高一領域探索 · 專題式探究</div>
+      <h1 class="reveal">向自然<br>借一個<em>答案</em></h1>
+      <p class="reveal">不從課本的最後一頁開始，而是從校園的一片葉、一顆種子、一滴水開始。觀察、實驗、再設計——這是麗山高中的仿生科技課。</p>
+      
+      <div class="hero-meta reveal">
+        <span><b>時間：</b>星期一 5～7 節</span>
+        <span><b>地點：</b>M301 生物實驗室</span>
+        <span><b>教師：</b>林獻升、郭瓊華老師</span>
+        <span><b>學分：</b>1 學分</span>
+      </div>
+      <div class="hero-links reveal">
+        <a class="hero-link" href="https://froglssh.github.io/lssh-bionics-course-intro/" target="_blank" rel="noopener">↗ 課程簡介簡報</a>
+        <a class="hero-link video" href="https://youtu.be/-71EOKCeidk" target="_blank" rel="noopener">▶ 課程簡介影片</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">SCROLL TO EXPLORE</div>
+  </header>
+
   <main>
-    <section class="intro"><h2 class="big-question">自然不是靈感庫，<br>而是<span class="under">一座正在運作的實驗室。</span></h2><div><p>蝙蝠以超音波定位，啟發雷達；鬼針草的倒鉤，啟發魔鬼氈；葉面上的微小結構，讓水珠帶走灰塵。仿生科技，不是模仿外型，而是讀懂生物如何解決問題。</p><p>課程以「校園生物仿生科技」為題，將學生帶進真實場域，透過每週三小時的引導式探究，練習把好奇轉成可以被驗證的問題。</p></div></section>
-    <section class="field" id="field"><div class="field-head"><div><div class="eyebrow">01 / THE FIELD</div><h2>校園，就是<br>研究現場。</h2></div><p>麗山高中緊鄰金面山保護區，生態池、樹蔭與步道構成學生的第一座野外實驗室。每一次駐足，都可能是一個新的研究起點。</p></div><img class="field-photo" src="assets/media/image44.png" alt="學生在校園中觀察生物"><div class="field-note"><b>FIELD NOTE 01</b><p>「先看見，才有可能提出問題。」學生以觀察、採集與紀錄，從校園生物的形態與功能中尋找仿生線索。</p></div></section>
-    <section class="method" id="method"><div class="method-title"><div class="eyebrow" style="color:#315d3d">02 / THE METHOD</div><h2>把一個「為什麼」，<br>走成一段研究。</h2><p>課程不是給答案，而是提供一套能把靈感變成證據的探究鷹架。</p></div><div class="steps"><article class="step"><div class="step-no">01 · NOTICE</div><h3>觀察</h3><p>辨認校園生物的形態、結構與現象，提出值得追問的問題。</p></article><article class="step"><div class="step-no">02 · TEST</div><h3>實驗</h3><p>設計可操作的探究活動，蒐集資料、分析差異，讓假設接受檢驗。</p></article><article class="step"><div class="step-no">03 · MAKE</div><h3>創思</h3><p>把自然策略轉譯為設計概念，完成具創意且可執行的仿生研究方案。</p></article></div></section>
-    <section class="lab"><div class="lab-photos"><img src="assets/media/image32.jpg" alt="葉面水珠的蓮葉效應"><img src="assets/media/image37.png" alt="學生操作仿生探究實驗"></div><div class="lab-text"><div class="eyebrow" style="color:#48612a">03 / HANDS ON</div><h2>手上有材料，腦中才有想法。</h2><p>從鬼針草種子的附著能力，到校園植物的蓮葉效應；從摺疊結構如何承受外力，到生物形態如何轉化為產品概念。學生不是看見科學，而是親手讓它發生。</p><div class="tags"><span>鬼針草 × 附著</span><span>蓮葉效應 × 自潔</span><span>摺疊結構 × 承載</span><span>校園生物 × 創新</span></div></div></section>
-    <section class="weeks" id="weeks"><header><div><div class="eyebrow">04 / SIX WEEKS</div><h2>六週的<br>仿生研究旅程。</h2></div><p>由概念啟動、實驗探究、校園觀察到成果發表，讓每一項活動都推進到自己的研究提案。</p></header><div class="week-grid"><article class="week"><b>WEEK 01</b><h3>仿生學與仿生科技</h3><p>認識仿生研究範疇與生活應用，開始尋找自然的解題策略。</p></article><article class="week"><b>WEEK 02</b><h3>奈米仿生科技</h3><p>探索葉面微結構與蓮葉效應，從奈米尺度看見自潔的可能。</p></article><article class="week"><b>WEEK 03</b><h3>摺疊仿生科技</h3><p>以摺疊結構的承載測試，思考結構如何回應外力與需求。</p></article><article class="week"><b>WEEK 04</b><h3>校園生物研究</h3><p>回到校園，從生物形態與行為中發展自己的仿生研究問題。</p></article><article class="week"><b>WEEK 05</b><h3>方案創思</h3><p>小組腦力激盪，將觀察與證據收束成可執行的研究設計。</p></article><article class="week"><b>WEEK 06</b><h3>成果發表</h3><p>發表仿生研究方案，透過同儕回饋，讓想法更精準、更有力量。</p></article></div></section>
-    <section class="archive" id="archive"><div class="archive-head"><div><div class="eyebrow" style="color:#315d3d">05 / COMPLETE COURSE NARRATIVE</div><h2>30 頁內容，<br>一條完整的課程故事。</h2></div><p>以下將課程簡報每一頁的核心文字、示例與活動紀錄重組為連續閱讀內容；頁碼只作為來源對照，不再以投影片方式呈現。</p></div><div id="pageNarrative"></div><div class="plan-sheet"><div><div class="eyebrow">FROM THE COURSE PLAN</div><h2>設計一門讓學生「做研究」的課。</h2><p>每週三小時，以 PBL 專題式探究讓學生從校園生物的觀察、實驗與討論，走向有證據的創意方案；跨領域知識在小組對話中交會，形成梅迪奇效應。</p></div><div class="plan-list"><div><b>課程資料</b><span>高一上選修 1 學分｜星期一第 5–7 節｜M301｜授課教師：林獻升</span></div><div><b>四項目標</b><span>認識仿生學範疇、生活應用、校園生物與仿生研究的關連，並規劃設計研究方案。</span></div><div><b>教學策略</b><span>採引導式探究：教師提供問題與鷹架，學生在校園與教室中發展活動、實驗與研究。</span></div><div><b>評量方式</b><span>分組 40%：合作與探究成果；個人 60%：活動參與、探究報告、研究方案發表。</span></div><div><b>對應學群</b><span>建築設計、工程、數理化、醫藥衛生、生命科學、農林漁牧。</span></div></div></div><div class="competencies"><article class="competency"><b>CORE COMPETENCY</b><h3>系統思考與問題解決</h3><p>以觀察、分析、假說實驗、論證建模與科學精神，建立研究能力。</p></article><article class="competency"><b>STUDENT PORTRAIT</b><h3>跨界與創新</h3><p>整合數位素養、設計思考、系統思考與合作表達，讓科學連結生活。</p></article><article class="competency"><b>THE NEXT STEP</b><h3>生物專題研究的起點</h3><p>完成可執行的校園生物仿生科技方案，是銜接後續生物專題課的重要基礎。</p></article></div><div class="archive-closer"><img src="assets/media/image40.jpg" alt="學生完成仿生探究實作"><div><div class="eyebrow" style="color:#bd5d35">THE INVITATION</div><h2>把校園裡的發現，變成未來研究的第一題。</h2><p>這是一門關於觀察的課，也是一門關於行動的課。學生帶著一個有創意、可執行的仿生研究方案離開課程，接著走向生物專題研究的下一段探索。</p></div></div></section>
-    <section class="outcome" id="outcome"><img src="assets/media/image53.png" alt="學生發表仿生研究成果"><div><div class="eyebrow" style="color:#bd5d35">05 / THE OUTCOME</div><h2>最後完成的，<br>不只是一份報告。</h2><p>學生將以小組合作完成一份「校園生物仿生科技研究方案」。它可能成為下一階段生物專題研究的題目，也是一種能力：看見問題、提出證據、勇敢設計新的可能。</p><div class="rubric"><div><span>分組評量：合作與探究成果</span><b>40%</b></div><div><span>個人評量：參與、報告與方案發表</span><b>60%</b></div></div></div></section>
+    <!-- Intro Section -->
+    <section class="intro container reveal" id="intro">
+      <div class="intro-grid">
+        <h2 class="big-question">自然不是靈感庫，<br>而是<span>一座正在運作的實驗室。</span></h2>
+        <div class="intro-copy">
+          <p>蝙蝠以超音波定位，啟發雷達；鬼針草的倒鉤，啟發魔鬼氈；葉面上的微小結構，讓水珠帶走灰塵。仿生科技，不是模仿外型，而是讀懂生物如何解決問題。</p>
+          <p>課程以「校園生物仿生科技」為題，將學生帶進真實場域，透過每週三小時的引導式探究，練習把好奇轉成可以被驗證的問題。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy Section (Green-Hand-Brain) -->
+    <section class="philosophy" id="philosophy">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">THE NUCLEUS</div>
+          <h2>「綠手腦」教學理念</h2>
+          <p>我們以綠色環境為觀察起點，透過動手操作的探究實驗，連結大腦的創新創思與應用搜尋。</p>
+        </div>
+        <div class="philosophy-grid">
+          <!-- Green Card -->
+          <article class="philosophy-card reveal">
+            <div class="philosophy-icon">🌿</div>
+            <h3>綠 (Green) · 環境觀察</h3>
+            <p>麗山高中緊鄰金面山保護區，豐富的水域、樹冠與地表生態構成學生的第一座野外實驗室。學生走進真實環境進行觀察、採樣與紀錄，在生態現象中尋找仿生的科學線索。</p>
+            <div class="card-number">G</div>
+          </article>
+          
+          <!-- Hand Card -->
+          <article class="philosophy-card reveal">
+            <div class="philosophy-icon">🛠️</div>
+            <h3>手 (Hand) · 探究實作</h3>
+            <p>親手進行實驗是驗證假設的唯一途徑。學生從鬼針草的附著力測試、姑婆芋葉面的自潔（蓮葉效應）實驗，到摺疊結構的承重防護衝擊測試。手上有材料，大腦才有靈感。</p>
+            <div class="card-number">H</div>
+          </article>
+          
+          <!-- Brain Card -->
+          <article class="philosophy-card reveal">
+            <div class="philosophy-icon">💡</div>
+            <h3>腦 (Brain) · 創新創思</h3>
+            <p>將自然界解決問題的機制進行「轉譯」。學生搜尋新興科技的生活應用，進行腦力激盪與小組設計思考，將科學實驗數據轉化為具備創意且可執行的「校園生物仿生科技研究方案」。</p>
+            <div class="card-number">B</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Six-Week Timeline Section -->
+    <section class="weeks-section" id="weeks">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">THE JOURNEY</div>
+          <h2>六週的仿生探究旅程</h2>
+          <p>遵循領域探索課程規劃表，每週三小時，以引導式探究鷹架，帶領小組一步一步從靈感走向提案。</p>
+        </div>
+
+        <div class="timeline-container">
+          <!-- Week 1 -->
+          <div class="timeline-item reveal" onclick="toggleTimeline(this)">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-title-wrap">
+                  <span class="timeline-week">WEEK 01</span>
+                  <h3>仿生學與仿生科技</h3>
+                </div>
+                <button class="timeline-expand-btn" aria-label="展開詳細資訊"></button>
+              </div>
+              <p class="timeline-summary">認識仿生研究的範疇與生活應用，探究鬼針草的附著現象，踏出自然的解題策略第一步。</p>
+              
+              <div class="timeline-details">
+                <div class="sessions-grid">
+                  <div class="session-col">
+                    <h4><span>第一節</span> 綠：概念啟動</h4>
+                    <p>認識仿生學範疇，探討生活中的經典案例（例如蝙蝠與雷達的關聯）。</p>
+                  </div>
+                  <div class="session-col">
+                    <h4><span>第二節</span> 手：探究實作</h4>
+                    <p>鬼針草種子附著實驗，觀察結構並測試種子在不同粗糙度材質上的附著率。</p>
+                  </div>
+                  <div class="session-col">
+                    <h4><span>第三節</span> 腦：應用搜尋</h4>
+                    <p>探尋魔鬼氈等附著仿生產品，並探討這項結構的優缺點與未來設計可能。</p>
+                  </div>
+                </div>
+                <div class="assignment-box">
+                  <h4>💡 本週任務與作業</h4>
+                  <p>「仿生科技應用產品整理」：搜尋並記錄 3 種日常生活中的仿生設計及其背後的生物機制。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 2 -->
+          <div class="timeline-item reveal" onclick="toggleTimeline(this)">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-title-wrap">
+                  <span class="timeline-week">WEEK 02</span>
+                  <h3>奈米仿生科技探究</h3>
+                </div>
+                <button class="timeline-expand-btn" aria-label="展開詳細資訊"></button>
+              </div>
+              <p class="timeline-summary">探索葉面微結構與蓮葉效應，探討山芋與姑婆芋等自潔結構，從微觀尺度看見功能機制。</p>
+              
+              <div class="timeline-details">
+                <div class="sessions-grid">
+                  <div class="session-col">
+                    <h4><span>第一節</span> 綠：微觀概念</h4>
+                    <p>生物奈米仿生科技原理，了解生物表面微結構（如荷葉表面乳突）如何影響微觀物理力學。</p>
+                  </div>
+                  <div class="session-col">
+                    <h4><span>第二節</span> 手：生態採樣</h4>
+                    <p>前往生態池採樣山芋、姑婆芋等葉片，並以水滴接觸角與滾動測試觀察「蓮葉效應」。</p>
+                  </div>
+                  <div class="session-col">
+                    <h4><span>第三節</span> 腦：應用創思</h4>
+                    <p>探索自潔塗料、超防水建材等奈米仿生科技，並發想這項機制可用於解決生活中的哪些困擾。</p>
+                  </div>
+                </div>
+                <div class="assignment-box">
+                  <h4>💡 本週任務與作業</h4>
+                  <p>「奈米科技產品創新設計」：思考如何將蓮葉效應應用於一項新的日常生活物品中，繪製草圖與說明。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 3 -->
+          <div class="timeline-item reveal" onclick="toggleTimeline(this)">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-title-wrap">
+                  <span class="timeline-week">WEEK 03</span>
+                  <h3>摺疊仿生科技探究</h3>
+                </div>
+                <button class="timeline-expand-btn" aria-label="展開詳細資訊"></button>
+              </div>
+              <p class="timeline-summary">從生物摺疊（如昆蟲翅膀、花瓣收納）出發，探究折疊結構如何承受外力衝擊與應對空間限制。</p>
+              
+              <div class="timeline-details">
+                <div class="sessions-grid">
+                  <div class="session-col">
+                    <h4><span>第一節</span> 綠：結構力學</h4>
+                    <p>探討自然界的生物摺疊（如樹葉在芽苞中的收納、甲蟲翅膀摺疊），並理解摺疊在力學與空間上的策略。</p>
+                  </div>
+                  <div class="session-col">
+                    <h4><span>第二節</span> 手：折疊測試</h4>
+                    <p>動手操作探究活動，設計與製作不同的摺疊紙結構，並進行承重與抗外力衝擊的量化測試。</p>
+                  </div>
+                  <div class="session-col">
+                    <h4><span>第三節</span> 腦：結構應用</h4>
+                    <p>搜尋人造衛星太陽能板、安全防護衣等摺疊應用，探討結構如何承受應力並極大化功能。</p>
+                  </div>
+                </div>
+                <div class="assignment-box">
+                  <h4>💡 本週任務與作業</h4>
+                  <p>「生物折疊產品創新設計」：設計一個具備摺疊緩衝或收納功能的新型防護包裝方案。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 4 -->
+          <div class="timeline-item reveal" onclick="toggleTimeline(this)">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-title-wrap">
+                  <span class="timeline-week">WEEK 04</span>
+                  <h3>校園生物仿生研究</h3>
+                </div>
+                <button class="timeline-expand-btn" aria-label="展開詳細資訊"></button>
+              </div>
+              <p class="timeline-summary">整合前三週的方法。回到校園生態環境，小組鎖定研究對象，從生物形態中分析生存策略與防護結構。</p>
+              
+              <div class="timeline-details">
+                <div class="sessions-grid">
+                  <div class="session-col">
+                    <h4><span>第一節</span> 綠：校園探索</h4>
+                    <p>走訪校園中特定生態棲地，針對植物形態（葉脈、莖結構）、動物行為或昆蟲結構進行細緻觀察與速寫。</p>
+                  </div>
+                  <div class="session-col">
+                    <h4><span>第二節</span> 手：形態特徵提取</h4>
+                    <p>小組討論挑選一種校園生物，藉由文獻搜尋與微觀拍攝，深入提取其具備仿生潛力的形态或機制特徵。</p>
+                  </div>
+                  <div class="session-col">
+                    <h4><span>第三節</span> 腦：問題定向</h4>
+                    <p>擬定研究方案的主題與大綱，設定研究問題與假說，思考該生物機制如何被量化探究與應用。</p>
+                  </div>
+                </div>
+                <div class="assignment-box">
+                  <h4>💡 本週任務與作業</h4>
+                  <p>「仿生科技研究方案製作」：小組完成初步研究企劃書，包括研究動機、仿生對象與研究問題設定。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 5 -->
+          <div class="timeline-item reveal" onclick="toggleTimeline(this)">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-title-wrap">
+                  <span class="timeline-week">WEEK 05</span>
+                  <h3>仿生研究方案創思</h3>
+                </div>
+                <button class="timeline-expand-btn" aria-label="展開詳細資訊"></button>
+              </div>
+              <p class="timeline-summary">展開跨領域的設計思考。以經典案例為引導，小組將實驗證據與自然機制轉譯為創新的仿生設計方案。</p>
+              
+              <div class="timeline-details">
+                <div class="sessions-grid">
+                  <div class="session-col">
+                    <h4><span>第一節</span> 綠：跨界設計案例</h4>
+                    <p>以 Mine Kafon（阿富汗仿生風力掃雷球）為例，理解設計如何由真實需求出發，結合蒲公英結構與風力力學。</p>
+                  </div>
+                  <div class="session-col">
+                    <h4><span>第二節</span> 手：方案模型/概念繪製</h4>
+                    <p>利用設計思考手法（如心智圖、腦力激盪），進行方案的產品概念轉譯，繪製精細的運作機構圖。</p>
+                  </div>
+                  <div class="session-col">
+                    <h4><span>第三節</span> 腦：簡報與展板製作</h4>
+                    <p>撰寫具備科學論證與實作設計的研究方案簡報，小組準備下週的總結性評量成果報告。</p>
+                  </div>
+                </div>
+                <div class="assignment-box">
+                  <h4>💡 本週任務與作業</h4>
+                  <p>「仿生科技研究企劃定稿」：完成完整的簡報投影片與設計概念海報草案，並上傳至學習平台。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 6 -->
+          <div class="timeline-item reveal" onclick="toggleTimeline(this)">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-title-wrap">
+                  <span class="timeline-week">WEEK 06</span>
+                  <h3>仿生研究方案發表</h3>
+                </div>
+                <button class="timeline-expand-btn" aria-label="展開詳細資訊"></button>
+              </div>
+              <p class="timeline-summary">成果展現與思維碰撞。進行小組發表與同儕互評，聆聽評鑑與回饋，檢視可行性，銜接未來專題研究。</p>
+              
+              <div class="timeline-details">
+                <div class="sessions-grid">
+                  <div class="session-col">
+                    <h4><span>第一節</span> 成果發表 I</h4>
+                    <p>各組進行仿生研究方案簡報演示，重點展示「生物機制、探究實驗、設計方案、生活應用」。</p>
+                  </div>
+                  <div class="session-col">
+                    <h4><span>第二節</span> 成果發表 II</h4>
+                    <p>繼續各組發表演示，並邀請其他組別與教師針對研究可行性與新穎度提問質詢。</p>
+                  </div>
+                  <div class="session-col">
+                    <h4><span>第三節</span> 方案評論與引導</h4>
+                    <p>進行小組自評與同儕互評；教師給予回饋，說明此方案如何作為高二「生物專題研究」課的敲門磚。</p>
+                  </div>
+                </div>
+                <div class="assignment-box">
+                  <h4>💡 本週任務與作業</h4>
+                  <p>「仿生科技課程成果報告」：完成個人反思回顧表，並整理整組的研究計畫書，作為修業檔案上傳。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide Explorer (PPTX 放映室) -->
+    <section class="slide-section" id="slides">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">SLIDE EXPLORER</div>
+          <h2>簡報內容故事放映室</h2>
+          <p>以下將 30 頁課程簡介投影片重新整合，您可在此互動切換、讀取解說文字，甚至開啟旁白朗讀。</p>
+        </div>
+
+        <div class="slide-viewer reveal">
+          <!-- Left Display Pane -->
+          <div class="slide-display-pane">
+            <div class="slide-canvas" id="slideCanvas">
+              <img id="mainSlideImg" src="assets/slides/slide_01.png" alt="投影片">
+            </div>
+            
+            <div class="slide-controls">
+              <div class="slide-navigation">
+                <button class="btn-nav" id="prevSlideBtn" onclick="navigateSlide(-1)" aria-label="上一頁">◀</button>
+                <button class="btn-nav" id="nextSlideBtn" onclick="navigateSlide(1)" aria-label="下一頁">▶</button>
+              </div>
+              
+              <div class="slide-counter">
+                <span id="currentSlideNum">01</span> / 30
+              </div>
+              
+              <div class="tts-controls">
+                <button class="btn-audio" id="ttsPlayBtn" onclick="toggleTTS()" aria-label="朗讀旁白">
+                  <!-- Audio Wave Icon -->
+                  <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                  <span>朗讀旁白</span>
+                </button>
+                <select class="tts-speed-select" id="ttsSpeed" onchange="changeTTSSpeed()" aria-label="選擇語速">
+                  <option value="0.8">0.8x</option>
+                  <option value="1" selected>1.0x</option>
+                  <option value="1.2">1.2x</option>
+                  <option value="1.5">1.5x</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Right Info Pane -->
+          <div class="slide-info-pane">
+            <div>
+              <div class="slide-meta-top">
+                <span class="slide-chapter-tag" id="slideChapter">CHAPTER 1</span>
+                <span id="slidePageSource" style="font-family: 'DM Mono', monospace; font-size: 0.8rem; color: var(--text-muted); float: right;">SOURCE P01</span>
+              </div>
+              <h3 id="slideTitle">載入中...</h3>
+              <div class="slide-desc-content" id="slideDescription">
+                載入中...
+              </div>
+            </div>
+            
+            <div class="slide-extra-info">
+              <h4>🎯 教學思考與指引</h4>
+              <p id="slideGuide">在此說明教師如何引導此頁概念。</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Filmstrip (Thumbnails) -->
+        <div class="slide-filmstrip-container reveal">
+          <div class="slide-filmstrip" id="slideFilmstrip">
+            <!-- Dynamic thumbnails filled by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 35-page course introduction: embedded, interactive, and complete -->
+    <section class="gpt-deck-section" id="gpt-deck">
+      <div class="container">
+        <div class="section-header gpt-deck-heading reveal">
+          <div>
+            <div class="eyebrow">35-PAGE COURSE INTRODUCTION</div>
+            <h2>完整課程簡介<br>圖文導覽</h2>
+          </div>
+          <p>本導覽完整嵌入「仿生科技課程簡介_GPT」的 35 頁內容：從仿生原理、每週實作、研究設計到學長姐成果案例；可逐頁切換、閱讀圖文解說與使用旁白朗讀。</p>
+        </div>
+        <iframe class="gpt-deck-frame" title="校園生物仿生科技 35 頁課程簡介" src="course-intro-35/index.html" loading="lazy"></iframe>
+        <p class="gpt-deck-note">若無法載入內嵌導覽，請<a href="course-intro-35/index.html" target="_blank" rel="noopener">在新分頁開啟完整 35 頁簡報</a>。</p>
+      </div>
+    </section>
+
+    <!-- Pathway Section (專題研究銜接路徑地圖) -->
+    <section class="pathway-section" id="pathway">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">RESEARCH PATHWAY</div>
+          <h2>生物探究與專題研究銜接地圖</h2>
+          <p>高一領域探索只是起點。麗山高中為您規劃了一條從新生學習營到生物專題研究的完整培育路徑。</p>
+        </div>
+
+        <div class="pathway-grid">
+          <!-- SVG Map -->
+          <div class="pathway-map reveal">
+            <svg viewBox="0 0 500 400" width="100%">
+              <!-- Background Connecting Path -->
+              <path class="map-path" d="M 50,300 C 120,330 180,200 250,220 C 320,240 380,100 450,120" />
+              <!-- Highlight Active Segment Path (cloned and dashed-off dynamically) -->
+              <path class="map-path-active" id="mapActivePath" d="M 50,300 C 120,330 180,200 250,220 C 320,240 380,100 450,120" stroke-dasharray="1000" stroke-dashoffset="1000" />
+              
+              <!-- Node 1: 新生學習營 -->
+              <g class="map-node active" transform="translate(50, 300)" onclick="selectPathwayNode(1)">
+                <circle r="22" />
+                <text y="4">營隊</text>
+              </g>
+
+              <!-- Node 2: 高一領域探索 -->
+              <g class="map-node" transform="translate(140, 290)" onclick="selectPathwayNode(2)">
+                <circle r="22" />
+                <text y="4">探索</text>
+              </g>
+
+              <!-- Node 3: 科學創思週 -->
+              <g class="map-node" transform="translate(230, 220)" onclick="selectPathwayNode(3)">
+                <circle r="22" />
+                <text y="4">創思</text>
+              </g>
+
+              <!-- Node 4: 探究與實作 -->
+              <g class="map-node" transform="translate(340, 180)" onclick="selectPathwayNode(4)">
+                <circle r="22" />
+                <text y="4">實作</text>
+              </g>
+
+              <!-- Node 5: 生物專題研究 -->
+              <g class="map-node" transform="translate(450, 120)" onclick="selectPathwayNode(5)">
+                <circle r="22" />
+                <text y="4">專題</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Description Card -->
+          <div class="node-details-card reveal">
+            <div class="node-tag" id="nodeTime">高一入學</div>
+            <h3 id="nodeTitle">新生學習營 (簡報力課程)</h3>
+            <p id="nodeDesc">作為麗山高中學子的第一步，在入學營隊中初步認識探究與簡報表達技巧，打下科學表達與論證的核心基石。</p>
+            <ul class="node-features" id="nodeFeatures">
+              <li>新生適應與團隊破冰</li>
+              <li>簡報表達與口語說服基礎訓練</li>
+              <li>科學思維感官啟盟</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Assessment Section (評量規準) -->
+    <section class="assessment-section" id="assessment">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">EVALUATION METRICS</div>
+          <h2>多元評量規準可視化</h2>
+          <p>重視小組探究的合作歷程，亦重視個人探究報告與方案發表的嚴謹度。點擊區塊看細節。</p>
+        </div>
+
+        <div class="assessment-grid">
+          <!-- Left: Circle Donut Chart -->
+          <div class="chart-container reveal">
+            <svg class="donut-chart" viewBox="0 0 42 42">
+              <circle class="donut-hole" cx="21" cy="21" r="15.915" fill="transparent"></circle>
+              <circle class="donut-ring" cx="21" cy="21" r="15.915" fill="transparent" stroke="var(--border-color)" stroke-width="3"></circle>
+              
+              <!-- Individual segment (60%) starting at 0 offset -->
+              <circle class="donut-segment segment-individual active" cx="21" cy="21" r="15.915" 
+                      onclick="selectAssessment('individual')" aria-label="個人評量 60%"></circle>
+              
+              <!-- Group segment (40%) offset by 60 -->
+              <circle class="donut-segment segment-group" cx="21" cy="21" r="15.915" 
+                      onclick="selectAssessment('group')" aria-label="分組評量 40%"></circle>
+            </svg>
+            <div class="chart-center-text">
+              <div class="percent" id="chartPercent">60%</div>
+              <div class="label" id="chartLabel">個人評量</div>
+            </div>
+          </div>
+
+          <!-- Right: Details panel -->
+          <div class="rubric-panel reveal">
+            <div class="rubric-header">
+              <h3 id="rubricCategoryTitle">個人評量</h3>
+              <span id="rubricCategoryWeight">60%</span>
+            </div>
+            
+            <div class="rubric-items-list" id="rubricItemsContainer">
+              <!-- Filled by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="footer"><div><strong>校園生物仿生科技</strong><br><small>麗山高中 115 學年度高一領域探索課程</small></div><p>課程設計｜林獻升老師<br><small>OBSERVE · TEST · MAKE</small></p></footer><script>
-    const chapters=[
-      {title:'起點：從自然尋找科技線索',range:'P01–P07',items:[
-        ['01','校園生物仿生科技','研究方法領域探索課程以「校園生物仿生科技」為主題，邀請學生從真實生物現象出發，建立科學研究的方法感。'],
-        ['02','什麼是仿生科技？','仿生科技從生物的構造、行為與功能取得靈感。蝙蝠利用超音波辨識環境，啟發人類發展雷達系統；關鍵在理解機制，而不只複製外觀。'],
-        ['03','金面山旁的學習場域','麗山高中地理位置優越，緊鄰金面山保護區。校園與周邊環境提供可長期觀察的物種與生態現象。','assets/media/image14.jpg'],
-        ['04','生物資源，就在身邊','校園生態環境多樣化，從水域、樹冠到地表都蘊藏研究素材；學生先建立敏銳觀察，才有好的問題。'],
-        ['05','善用校園生物做實驗','課程把各式校園生物轉化成探究材料，讓課堂不止於閱讀案例，而是在情境中完成實驗、紀錄與討論。','assets/media/image44.png'],
-        ['06','五個探究模組','仿生學與仿生科技、奈米仿生、摺疊仿生、校園生物仿生研究，以及仿生研究方案發表，組成完整的實作課程模組。'],
-        ['07','綠手腦的課程規劃','課程以「綠手腦」連結三件事：看見自然的綠色環境、用手進行探究實作、用腦完成應用搜尋與創新設計。']
-      ]},
-      {title:'第一週：附著，從鬼針草開始',range:'P08–P10',items:[
-        ['08','魔鬼氈的自然原型','第一週進行魔鬼氈仿生科技探究實驗：從鬼針草種子「為何能附著」的現象，推進到結構與功能的提問。'],
-        ['09','把附著能力變成可測量的問題','學生比較種子與不同材質接觸後的情形，練習設定變因、操作觀察、記錄結果，讓「黏得住」成為能被探究的假說。','assets/media/image37.png'],
-        ['10','從結果回到設計','實作不止於驗證自然現象；學生進一步搜尋魔鬼氈的生活應用，思考倒鉤式結構可如何回應新的使用需求。']
-      ]},
-      {title:'第二週：微小尺度的自潔祕密',range:'P11–P14',items:[
-        ['11','奈米仿生科技探究','第二週聚焦生物表面的微觀結構。學生認識「生物奈米仿生科技」，再以校園植物葉面作為探究對象。'],
-        ['12','哪些葉子有蓮葉效應？','山芋、姑婆芋等葉片成為實驗樣本。學生觀察水滴在葉面上是否容易滾動，並比較不同葉面呈現的差異。','assets/media/image32.jpg'],
-        ['13','到生態池採樣與觀察','學生走進校園生態池，觀察與採集各種葉片回到教室做實驗；場域觀察、採樣與實作在此連成一件事。'],
-        ['14','奈米科技的應用創思','透過蓮葉效應，學生理解微小結構也能影響巨大功能，接著把自潔、防水等效果轉譯為產品創新方向。']
-      ]},
-      {title:'第三週：把自然的結構折成力量',range:'P15–P17',items:[
-        ['15','摺疊仿生科技探究','第三週從「生物摺疊」切入，認識結構不是靜止的外觀，而是能在收納、展開與受力間做出回應的設計。'],
-        ['16','折疊結構能承受多少衝擊？','學生製作並測試不同折疊結構，探究其能承載多少外力衝擊；以可重複的測試建立結構與功能的證據。','assets/media/image40.jpg'],
-        ['17','從摺痕找到應用','比較測試結果後，學生思考折疊結構如何應用於日常產品、建築或防護設計，完成由實驗通往創思的跨越。']
-      ]},
-      {title:'第四、五週：把觀察變成自己的研究方案',range:'P18–P23',items:[
-        ['18','校園生物仿生研究','第四週回到校園生物本身。學生整合前三週的探究方法，從形態、功能或行為中重新發現值得研究的問題。'],
-        ['19','生物形態，設計線索','學生以校園生物的形態特徵為起點，辨認其在附著、防水、支撐、移動或保護上的策略，發展仿生研究方向。'],
-        ['20','從觀察紀錄走向研究問題','小組將自然觀察、資料搜尋與初步實驗串接，釐清研究對象、問題、可能方法及預期產出。'],
-        ['21','創新方案的參考：Mine Kafon','以仿生掃雷工具 Mine Kafon 為例，學生看見跨領域設計如何由問題出發，將自然啟發轉化為有社會意義的工具。'],
-        ['22','仿生研究方案成果發表','第五週進入成果發表。每組說明研究動機、自然原型、探究設計與創新構想，讓想法接受同儕提問與評論。','assets/media/image53.png'],
-        ['23','讓發表成為下一次修正','成果發表不是結束。學生從回饋中檢視研究方案的可行性與新穎性，調整論證與設計方向。']
-      ]},
-      {title:'收束：以科學探究走向下一段研究',range:'P24–P30',items:[
-        ['24','看見完整的科學探究過程','課程以仿生科技為載體，讓學生經歷觀察、提問、假說、實驗、分析、創思與表達，理解科學不是單一答案。'],
-        ['25','評量的是歷程，也是成果','分組評量占 40%，著重小組合作程度與探究活動成果；個人評量占 60%，包含操作參與、探究報告與研究方案發表。'],
-        ['26','銜接生物專題研究','領域探索 I&II 是後續生物專題課的基礎。完成探究與方案發表後，學生可在高一、高二逐步走向專題初探、專題研究與成果發表。'],
-        ['27','一條可持續的研究路徑','課程銜接新生學習營、科學創思週、自然科學探究與實作及多元選修，讓研究能力在不同階段累積。'],
-        ['28','從課堂走向專題','生物領域探索提供進階研究的共同語言與方法，讓學生進入專題課時，能更快聚焦問題與展開實驗。'],
-        ['29','讓選擇成為行動','選修這門課，不是提早決定答案，而是為自己保留一條可以持續提問、試驗與創作的路。'],
-        ['30','歡迎走進仿生科技','歡迎選修生物領域探索「仿生科技」課程：從校園出發，理解自然，並提出屬於自己的創新研究方案。']
-      ]}
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-logo">
+        <strong>校園生物仿生科技</strong>
+        <span>麗山高中高一領域探索課程</span>
+      </div>
+      
+      <div class="footer-info">
+        <p>課程設計與授課｜林獻升、郭瓊華老師</p>
+        <p>上課教室｜M301 生物學實驗室</p>
+        <small>OBSERVE · TEST · MAKE</small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ----------------------------------------------------
+       JavaScript Logic
+       ---------------------------------------------------- -->
+  <script>
+    /* ----------------------------------------------------
+       Slide Data Definition (P01 to P30)
+       ---------------------------------------------------- */
+    const slideData = [
+      {
+        no: "01",
+        chapter: "起點：從自然尋找科技線索",
+        title: "校園生物仿生科技與研究方法",
+        text: "領域探索課程以「校園生物仿生科技」為主題，邀請學生從真實生物現象出發，建立科學研究的方法感，引領高一學生開拓科學視野。",
+        guide: "向學生介紹本學期課程架構，引導其思考「如何以科學眼光觀察自然現象」，並對未來高二專題研究建立初步方向感。"
+      },
+      {
+        no: "02",
+        chapter: "起點：從自然尋找科技線索",
+        title: "什麼是仿生科技？",
+        text: "仿生科技是從生物的構造、行為與功能取得靈感。例如蝙蝠利用超音波辨識環境，啟發人類發展雷達系統。關鍵在理解生物機制，而不只是表面形似。",
+        guide: "說明仿生(Biomimicry)的精髓在於結構功能的「機制轉譯」，提醒學生不要落入「純外觀繪圖」的設計，而是著重實驗探究科學理路。"
+      },
+      {
+        no: "03",
+        chapter: "起點：從自然尋找科技線索",
+        title: "金面山旁的學習場域",
+        text: "麗山高中地理位置優越，緊鄰內湖金面山保護區。校園與周邊環境提供極其豐富且可長期觀察的物種、植物與生態現象，是天然的科研基地。",
+        guide: "激發學生的在地情懷，引導他們了解「金面山豐富的生態」就是本校得天獨厚的研究資產，就在每天走過的校園圍牆邊。"
+      },
+      {
+        no: "04",
+        chapter: "起點：從自然尋找科技線索",
+        title: "生物資源，就在身邊",
+        text: "校園的生態環境多樣化，生物資源非常豐富，從水域、樹冠到地表都蘊藏研究素材。學生必須先建立敏銳觀察，才能提出好問題。",
+        guide: "展示校園常見物種照片，引導學生練習放慢腳步。引導提問：『每天看到的生態池落葉、水面上張力運動的昆蟲，可能藏有什麼發明線索？』"
+      },
+      {
+        no: "05",
+        chapter: "起點：從自然尋找科技線索",
+        title: "善加利用校園生物做實驗",
+        text: "課程把各式校園生物轉化成探究材料，讓課堂不止於閱讀案例，而是在情境中完成動手實驗、實驗紀錄與小組對話。",
+        guide: "說明本課程高度注重動手實作(Hands-on)。每週都會有小組合作實驗，學生需要建立數據蒐集、變因控制等基礎探究能力。"
+      },
+      {
+        no: "06",
+        chapter: "起點：從自然尋找科技線索",
+        title: "五個探究課程模組",
+        text: "由仿生學基礎、奈米仿生、摺疊仿生、校園生物研究與仿生研究方案發表，組成一套完整且由淺入深的引導式探究課程模組。",
+        guide: "解析課程的藍圖。前三週由教師帶領主題實驗，第四至五週為自主創思企劃，第六週為正式的成果發表大會。"
+      },
+      {
+        no: "07",
+        chapter: "起點：從自然尋找科技線索",
+        title: "綠手腦的課程規劃與作業",
+        text: "課程以「綠、手、腦」連結教學活動：觀察自然綠色環境、動手進行探究實作、用腦完成應用搜尋與仿生研究方案設計，每週均有對應作業推動進度。",
+        guide: "向學生解說每堂課的三節架構：第一節概念(綠)、第二節動手(手)、第三節討論創思(腦)；以及各週作業如何銜接成期末企劃。"
+      },
+      {
+        no: "08",
+        chapter: "第一週：附著，從鬼針草開始",
+        title: "魔鬼氈仿生科技探究實驗",
+        text: "第一週魔鬼氈探究實驗：從校園鬼針草種子「為何能附著」的現象出發，引導學生思考生物形態構造與物體表面的相互作用。",
+        guide: "以鬼針草作為手作起點。讓學生使用放大鏡或顯微鏡觀察鬼針草種子頂端「倒鉤」結構，引導提問：『這構造如何讓它在哺乳動物毛髮上附著？』"
+      },
+      {
+        no: "09",
+        chapter: "第一週：附著，從鬼針草開始",
+        title: "把附著力變成可測量的問題",
+        text: "學生比較種子與不同粗糙度材質接觸後的情形，練習設定變因、定量測量與記錄結果，將「黏得住」的直觀印象轉化為可以被檢驗的假說與數據。",
+        guide: "示範如何將日常觀察量化。引導學生思考如何測量附著率、控制抖動的力道、如何挑選不同接觸介質進行對比實驗。"
+      },
+      {
+        no: "10",
+        chapter: "第一週：附著，從鬼針草開始",
+        title: "從結果回到仿生設計",
+        text: "實作不止於驗證鬼針草結構；學生進一步搜尋魔鬼氈的發明歷史與在生活中的多種應用，思考倒鉤式結構在極端環境下可如何改進以回應新的需求。",
+        guide: "引導腦力激盪。例如太空衣、深海潛水裝備中的魔鬼氈應用。讓學生理解「向自然借答案」後，還需經過「工程改良」才能解決人類的問題。"
+      },
+      {
+        no: "11",
+        chapter: "第二週：微小尺度的自潔祕密",
+        title: "奈米仿生科技與蓮葉效應",
+        text: "第二週聚焦生物表面的微觀世界。學生認識「生物奈米仿生科技」，探究自然界如何利用極小的奈米乳突結構達成令人驚嘆的宏觀物理特性。",
+        guide: "介紹超疏水性(Superhydrophobicity)物理原理。以接觸角大於 150 度概念啟發學生，建立對奈米尺度科技應用的感性認識。"
+      },
+      {
+        no: "12",
+        chapter: "第二週：微小尺度的自潔祕密",
+        title: "哪些葉子有蓮葉效應？",
+        text: "以山芋、姑婆芋等校園植物葉片作為實驗樣本。學生滴水觀察水珠在葉面上是否保持圓球狀、是否容易滾動，並比較不同物種間的疏水程度差異。",
+        guide: "引導學生在課堂小組活動中，比較有蓮葉效應（如山芋）與沒有蓮葉效應（如一般盆栽葉片）的水滴形態，並討論背後原因。"
+      },
+      {
+        no: "13",
+        chapter: "第二週：微小尺度的自潔祕密",
+        title: "到生態池採樣與實驗觀察",
+        text: "學生走出教室親自採樣。場域觀察、樣本採集與顯微鏡結構觀察在此連成一氣，讓學生體會「科學研究的第一現場就在戶外」。",
+        guide: "帶隊至校園生態池進行實地考察，指導學生進行非破壞性採樣，回教室進行滴水滾動與微觀結構分析。"
+      },
+      {
+        no: "14",
+        chapter: "第二週：微小尺度的自潔祕密",
+        title: "奈米科技的應用創思",
+        text: "透過蓮葉效應，學生理解微小結構也能影響巨大功能，進而將自潔、抗汙、防水防塵等效果，轉譯為建築外牆或民生用品的創新產品方向。",
+        guide: "腦力激盪作業設計引導：『如果玻璃或布料能像荷葉一樣自潔，這會解決什麼社會問題？』引導學生設計新型雨傘或抗汙外牆防護方案。"
+      },
+      {
+        no: "15",
+        chapter: "第三週：把自然的結構折成力量",
+        title: "摺疊仿生科技與力學探究",
+        text: "第三週從「生物摺疊」切入，認識結構不是靜止的外觀，而是能在收納、展開、緩衝與受力間做出精妙回應的設計機制。",
+        guide: "以樹葉在芽苞中的收納、昆蟲翅膀摺疊為例，介紹摺疊幾何（如三浦摺疊 Miura-ori）。引導學生思考結構如何將「薄弱的材質」折出「強大的剛性」。"
+      },
+      {
+        no: "16",
+        chapter: "第三週：把自然的結構折成力量",
+        title: "折疊結構能承受多少衝擊？",
+        text: "學生動手製作不同的摺疊幾何結構，並進行定量抗外力衝擊與承重測試，以可重複的實驗證據建立「結構與功能」之間的關連性。",
+        guide: "學生利用書粉紙、卡紙製作摺疊柱狀結構，以重物加壓，測量其變形臨界點。引導思考：『怎樣的摺痕配置最能分散應力？』"
+      },
+      {
+        no: "17",
+        chapter: "第三週：把自然的結構折成力量",
+        title: "從摺痕找到應用創思",
+        text: "比較摺疊結構測試結果後，小組探討將此幾何摺疊結構應用於日常物流緩衝、防撞防具、高強度輕量化建築結構，完成由實驗通往創思的跨越。",
+        guide: "引導小組連結實際生活需求。例如：如何為快遞紙箱設計無塑料的摺疊緩衝層，既環保又能抵抗重摔衝擊？"
+      },
+      {
+        no: "18",
+        chapter: "第四、五週：把觀察變成自己的研究方案",
+        title: "校園生物仿生自主研究",
+        text: "第四週回到校園生物本身。學生整合前三週所學的觀察與實驗方法，從生物形態、功能或行為中重新發現值得研究的仿生科學問題。",
+        guide: "本節為自主探究的起點。引導學生以小組為單位，自選一項校園生物現象，撰寫探究主題，不再由老師直接給予實驗步驟。"
+      },
+      {
+        no: "19",
+        chapter: "第四、五週：把觀察變成自己的研究方案",
+        title: "生物形態中的設計線索",
+        text: "學生以校園植物葉脈結構、種子散播方式或昆蟲足爪形態等特徵為起點，辨認其在附著、防水、防撞、結構支撐上的自然策略。",
+        guide: "引導學生運用數位相機與解剖顯微鏡進行近焦拍攝，將生物特徵以草圖描繪出來，建立其形態與功能關係的論證基礎。"
+      },
+      {
+        no: "20",
+        chapter: "第四、五週：把觀察變成自己的研究方案",
+        title: "從觀察紀錄走向研究問題",
+        text: "小組將自然觀察、文獻資料搜尋與初步實驗串接，明確界定其仿生研究對象、研究核心問題、預定採取的實驗方法及預期產出方案。",
+        guide: "協助學生收斂想法。很多高一學生選題過於龐大（如：模仿壁虎做機械人），應指導其聚焦在「單一機制與可測量變因」的探究。"
+      },
+      {
+        no: "21",
+        chapter: "第四、五週：把觀察變成自己的研究方案",
+        title: "創新方案案例：Mine Kafon 掃雷工具",
+        text: "以阿富汗設計師發明的 Mine Kafon 掃雷球為例，學生看見跨領域設計如何從真實社會問題出發，巧妙將蒲公英種子結構轉化為低成本風力掃雷工具。",
+        guide: "播放 Mine Kafon 設計影片。引導提問：『一粒蒲公英種子能為飽受地雷侵害的國家帶來什麼希望？』讓學生體會仿生的終極目標是「關懷生命與實踐價值」。"
+      },
+      {
+        no: "22",
+        chapter: "第四、五週：把觀察變成自己的研究方案",
+        title: "仿生研究方案發表準備與製作",
+        text: "第五週小組進行方案創思定稿。學生整合觀察紀錄與實驗數據，製作專題報告簡報與海報，準備在第六週發表會上說明研究可行性與新穎性。",
+        guide: "提供「研究方案企劃書」與「簡報結構鷹架」，指導學生如何邏輯清晰地表達：背景動機、自然機制、實驗設計、仿生提案與應用價值。"
+      },
+      {
+        no: "23",
+        chapter: "第四、五週：把觀察變成自己的研究方案",
+        title: "讓發表成為科學思辨與修正的歷程",
+        text: "成果發表不只是終點，更是一種歷程。藉由同學與教師的質詢提問，小組能檢視自身研究設計的漏洞，在回饋中修正論證與設計方向。",
+        guide: "強調「同儕評論」在科學社群中的重要性，培養學生理性接受質疑、有理有據地為自己設計辯護的科學精神。"
+      },
+      {
+        no: "24",
+        chapter: "收束：以科學探究走向下一段研究",
+        title: "了解科學探究與實作的完整歷程",
+        text: "仿生科技課程是引導探究的載體，引導學生完整歷練「觀察、提問、假說、實驗、分析、創思與口頭發表」的流程，體會科學探究是動態修正而非單一答案。",
+        guide: "總結學生的能力成長。回顧這六週他們如何從小組爭吵、實驗失敗，走到能上台自信地發表一份完整的學術企劃。"
+      },
+      {
+        no: "25",
+        chapter: "收束：以科學探究走向下一段研究",
+        title: "評量方式：重視歷程與成果的平衡",
+        text: "分組評量占 40%，重視團隊協作與實驗成果；個人評量占 60%，包含操作參與、個人探究報告與期末研究方案發表，兼顧個人表現與團隊成果。",
+        guide: "說明評分規準 (Rubric) 的透明化設計，旨在讓每位同學明確知道如何藉由精緻操作、認真寫報告與表達來獲得好成績。"
+      },
+      {
+        no: "26",
+        chapter: "收束：以科學探究走向下一段研究",
+        title: "銜接高二「生物專題研究」",
+        text: "領域探索是麗山高中科研的核心敲門磚。在領域探索中發表的仿生研究企劃，將是學生進入高二「生物專題研究」多元選修課程的重要基礎門檻。",
+        guide: "說明課程縱向銜接。激勵對生物科研有熱忱的同學：『在此完成的方案，就是你高二生物專題研究的第一題！』"
+      },
+      {
+        no: "27",
+        chapter: "收束：以科學探究走向下一段研究",
+        title: "一條可持續的麗山科研養成路徑",
+        text: "學校規劃了從新生營簡報力、領域探索、科學創思週、高二專題研究、到成果發表的系統化科研養成軌道，讓研究能力在各學習階段穩健累積。",
+        guide: "展示麗山高中卓越的科學特色培育地圖，讓高一新生看見自己身為「麗山科學人」未來三年的學習全貌。"
+      },
+      {
+        no: "28",
+        chapter: "收束：以科學探究走向下一段研究",
+        title: "從領域探索課堂走向學術專題",
+        text: "生物領域探索提供了進階研究的共同語言（如變因控制、假說檢定與機制轉譯），讓學生升上高二進入專題實驗室時，能立即上手開展題目。",
+        guide: "提醒學生這六週學到的「觀察、量化、簡報」是終身受用的學術軟實力，能幫助他們銜接未來各領域的專題研究。"
+      },
+      {
+        no: "29",
+        chapter: "收束：以科學探究走向下一段研究",
+        title: "讓選擇成為你的科學實踐行動",
+        text: "選修這門課，不是提早給自己決定人生的答案，而是為自己保留一條可以持續提問、親自動手試驗、勇敢進行設計與創作的探索之路。",
+        guide: "勉勵學生保持對自然的好奇心。正如仿生學大師 Janine Benyus 所言：『向自然借答案，本身就是一場對生命表達敬畏的行動。』"
+      },
+      {
+        no: "30",
+        chapter: "收束：以科學探究走向下一段研究",
+        title: "歡迎走進麗山生物仿生科技的世界",
+        text: "歡迎高一同學選修生物領域探索「仿生科技」課程：從觀察身邊的校園生物出發，理解大自然的奧秘機制，提出屬於你獨一無二的創新研究企劃！",
+        guide: "向未來的學生發出熱情邀請。引導同學參觀歷屆方案成果展，為本課程的數位介紹畫下完美句點。"
+      }
     ];
-    document.querySelector('#pageNarrative').innerHTML=chapters.map(ch=>`<section class="chapter-band"><header><h3>${ch.title}</h3><span>${ch.range} · 簡報內容轉譯</span></header><div class="page-stream">${ch.items.map(([no,title,text,img])=>`<article class="page-note ${img?'with-photo':''}">${img?`<img src="${img}" alt="${title}">`:''}<div class="note-copy"><div class="page-no">SOURCE P${no}</div><h4>${title}</h4><p>${text}</p><div class="source">COURSE PRESENTATION · PAGE ${no}</div></div></article>`).join('')}</div></section>`).join('');
+
+    /* ----------------------------------------------------
+       Active State Management
+       ---------------------------------------------------- */
+    let currentSlideIndex = 0;
+    let ttsUtterance = null;
+    let isPlayingTTS = false;
+
+    /* ----------------------------------------------------
+       Initialize Page
+       ---------------------------------------------------- */
+    document.addEventListener("DOMContentLoaded", () => {
+      // Always enter this course site from its cover, not from a saved
+      // scroll position or the slide-viewer thumbnail initialization.
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      if (!window.location.hash) window.scrollTo(0, 0);
+
+      // 1. Initialize Slide Filmstrip
+      initFilmstrip();
+      
+      // 2. Load Initial Slide
+      loadSlide(0);
+      
+      // 3. Initialize Assessment Rubric
+      selectAssessment('individual');
+      
+      // 4. Initialize Pathway Active Path
+      selectPathwayNode(2); // Default highlight exploration node
+
+      // 5. Scroll Reveal Intersection Observer
+      initScrollReveal();
+
+      // 6. Theme Toggle Mode Initialization
+      initThemeMode();
+    });
+
+    /* ----------------------------------------------------
+       Theme Mode Setup (Light / Dark)
+       ---------------------------------------------------- */
+    function initThemeMode() {
+      const themeToggleBtn = document.getElementById("themeToggleBtn");
+      const sunIcon = themeToggleBtn.querySelector(".sun-icon");
+      const moonIcon = themeToggleBtn.querySelector(".moon-icon");
+      
+      // Check local storage for preference
+      const savedTheme = localStorage.getItem("theme");
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      
+      if (savedTheme === "dark" || (!savedTheme && prefersDark)) {
+        document.body.classList.add("dark-mode");
+        sunIcon.style.display = "block";
+        moonIcon.style.display = "none";
+      } else {
+        document.body.classList.remove("dark-mode");
+        sunIcon.style.display = "none";
+        moonIcon.style.display = "block";
+      }
+      
+      themeToggleBtn.addEventListener("click", () => {
+        document.body.classList.toggle("dark-mode");
+        const isDark = document.body.classList.contains("dark-mode");
+        localStorage.setItem("theme", isDark ? "dark" : "light");
+        
+        if (isDark) {
+          sunIcon.style.display = "block";
+          moonIcon.style.display = "none";
+        } else {
+          sunIcon.style.display = "none";
+          moonIcon.style.display = "block";
+        }
+      });
+    }
+
+    /* ----------------------------------------------------
+       Scroll Reveal Setup
+       ---------------------------------------------------- */
+    function initScrollReveal() {
+      const revealElements = document.querySelectorAll(".reveal");
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px"
+      });
+      
+      revealElements.forEach(el => observer.observe(el));
+    }
+
+    /* ----------------------------------------------------
+       Six-Week Timeline Interaction
+       ---------------------------------------------------- */
+    function toggleTimeline(element) {
+      // Toggle active class on clicked item
+      const isActive = element.classList.contains("active");
+      
+      // Collapse all items first
+      document.querySelectorAll(".timeline-item").forEach(item => {
+        item.classList.remove("active");
+      });
+      
+      // Toggle clicked
+      if (!isActive) {
+        element.classList.add("active");
+      }
+    }
+
+    /* ----------------------------------------------------
+       Slide Explorer Functions
+       ---------------------------------------------------- */
+    function initFilmstrip() {
+      const filmstrip = document.getElementById("slideFilmstrip");
+      filmstrip.innerHTML = slideData.map((slide, idx) => `
+        <div class="slide-thumb" id="thumb-${idx}" onclick="loadSlide(${idx})">
+          <img src="assets/slides/slide_${slide.no}.png" alt="Slide ${slide.no}">
+        </div>
+      `).join('');
+    }
+
+    function loadSlide(index) {
+      if (index < 0 || index >= slideData.length) return;
+      
+      // Stop TTS if playing
+      stopTTS();
+      
+      currentSlideIndex = index;
+      const slide = slideData[index];
+      
+      // Update UI elements
+      const canvas = document.getElementById("slideCanvas");
+      const mainImg = document.getElementById("mainSlideImg");
+      
+      canvas.classList.add("loading");
+      
+      // Preload image
+      const tempImg = new Image();
+      tempImg.src = `assets/slides/slide_${slide.no}.png`;
+      tempImg.onload = () => {
+        mainImg.src = tempImg.src;
+        canvas.classList.remove("loading");
+      };
+      
+      // Fallback in case image load fails
+      tempImg.onerror = () => {
+        // Try fallback to JPG just in case
+        mainImg.src = `assets/slides/slide-${slide.no}.jpg`;
+        canvas.classList.remove("loading");
+      };
+      
+      document.getElementById("currentSlideNum").innerText = slide.no;
+      document.getElementById("slideChapter").innerText = slide.chapter;
+      document.getElementById("slidePageSource").innerText = `SOURCE P${slide.no}`;
+      document.getElementById("slideTitle").innerText = slide.title;
+      document.getElementById("slideDescription").innerText = slide.text;
+      document.getElementById("slideGuide").innerText = slide.guide;
+      
+      // Update active thumbnail
+      document.querySelectorAll(".slide-thumb").forEach(thumb => {
+        thumb.classList.remove("active");
+      });
+      const activeThumb = document.getElementById(`thumb-${index}`);
+      if (activeThumb) {
+        activeThumb.classList.add("active");
+        // Centre the thumbnail inside its own horizontal strip only.
+        // scrollIntoView() can otherwise scroll the whole document down to
+        // the slide section during page initialization.
+        const filmstrip = document.getElementById("slideFilmstrip");
+        const left = activeThumb.offsetLeft - (filmstrip.clientWidth - activeThumb.clientWidth) / 2;
+        filmstrip.scrollTo({ left: Math.max(0, left), behavior: index === 0 ? 'auto' : 'smooth' });
+      }
+      
+      // Disabled nav buttons state
+      document.getElementById("prevSlideBtn").disabled = (index === 0);
+      document.getElementById("nextSlideBtn").disabled = (index === slideData.length - 1);
+    }
+
+    function navigateSlide(direction) {
+      loadSlide(currentSlideIndex + direction);
+    }
+
+    // Browsers can restore an older vertical position after images and the
+    // embedded course deck have finished loading. Keep only a fresh, hashless
+    // entry at the cover; anchored links still work normally.
+    window.addEventListener("load", () => {
+      if (!window.location.hash) requestAnimationFrame(() => window.scrollTo(0, 0));
+    });
+    window.addEventListener("pageshow", () => {
+      if (!window.location.hash) window.scrollTo(0, 0);
+    });
+
+    /* ----------------------------------------------------
+       Web Speech API (TTS Text-to-Speech)
+       ---------------------------------------------------- */
+    function toggleTTS() {
+      if (isPlayingTTS) {
+        stopTTS();
+      } else {
+        startTTS();
+      }
+    }
+
+    function startTTS() {
+      if (!('speechSynthesis' in window)) {
+        alert("抱歉，您的瀏覽器不支援語音朗讀功能。請使用 Chrome 或 Safari 等現代瀏覽器。");
+        return;
+      }
+      
+      // Get text to read
+      const title = document.getElementById("slideTitle").innerText;
+      const text = document.getElementById("slideDescription").innerText;
+      const guide = document.getElementById("slideGuide").innerText;
+      const fullSpeechText = `${title}。內容：${text}。教師引導：${guide}`;
+      
+      window.speechSynthesis.cancel(); // Cancel any current speech
+      
+      ttsUtterance = new SpeechSynthesisUtterance(fullSpeechText);
+      ttsUtterance.lang = "zh-TW"; // Chinese Taiwan Mandarin
+      
+      // Set Speed
+      const speedSelect = document.getElementById("ttsSpeed");
+      ttsUtterance.rate = parseFloat(speedSelect.value) || 1.0;
+      
+      // Visual feedback
+      const playBtn = document.getElementById("ttsPlayBtn");
+      playBtn.querySelector("span").innerText = "停止朗讀";
+      playBtn.style.color = "var(--color-primary)";
+      isPlayingTTS = true;
+      
+      ttsUtterance.onend = () => {
+        stopTTS();
+      };
+      
+      ttsUtterance.onerror = (e) => {
+        console.error("TTS error:", e);
+        stopTTS();
+      };
+      
+      window.speechSynthesis.speak(ttsUtterance);
+    }
+
+    function stopTTS() {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+      const playBtn = document.getElementById("ttsPlayBtn");
+      if (playBtn) {
+        playBtn.querySelector("span").innerText = "朗讀旁白";
+        playBtn.style.color = "var(--color-accent)";
+      }
+      isPlayingTTS = false;
+    }
+
+    function changeTTSSpeed() {
+      if (isPlayingTTS) {
+        // Restart with new speed
+        stopTTS();
+        startTTS();
+      }
+    }
+
+    /* ----------------------------------------------------
+       Pathway Map Interaction
+       ---------------------------------------------------- */
+    const pathwayData = {
+      1: {
+        time: "高一上 · 入學營隊",
+        title: "新生學習營 (簡報力課程)",
+        desc: "麗山科學人養成計畫的起手式。在短短幾天營隊內，高一新生集中訓練口語說服、論證架構與簡報製作能力。培養「將複雜想法轉化為清晰簡報」的素養，為未來的專題發表奠定良好的表達力底蘊。",
+        features: ["新生破冰與小組溝通協作", "簡報說服力與資訊視覺化", "建立科學論證的思維骨架"]
+      },
+      2: {
+        time: "高一上 · 校訂必修選修 (1學分)",
+        title: "領域探索 I & II (生物領域：仿生科技)",
+        desc: "本介紹網頁對應的課程。在每週 3 小時、共 6 週的探究實作中，學生將結合校園自然環境，以「綠、手、腦」三大支柱展開探究實驗。此階段專注於「探究技能的引導與仿生企劃書的撰寫」，並作為銜接生物專題的重要門檻。",
+        features: ["生物形態的機制觀察與採樣 (綠)", "鬼針草、蓮葉自潔、摺疊承載實驗 (手)", "Mine Kafon 仿生研究方案企劃與發表 (腦)"]
+      },
+      3: {
+        time: "高一上 · 學期中 (密集式課程)",
+        title: "科學創思週 (科學方法引導)",
+        desc: "打破常規學科限制的跨領域學科週活動。學生以密集探究模式進行專題實作衝擊，探討力學、結構、自然材料的應用。在短時間內激發高強度的團隊創意思辨，啟發跨領域的「梅迪奇效應」。",
+        features: ["跨領域自然科學專題挑戰", "高強度的實作限制與問題解決", "創新設計思考引導"]
+      },
+      4: {
+        time: "高一下 · 部定必修 (4學分)",
+        title: "自然科學探究與實作",
+        desc: "高一下學期重要的部定必修課。學生在這裡將學到「更嚴謹的科學探究四階段」：發現問題、規劃與研究、論證與建模、表達與分享。相較高一領域探索，探究與實作更加強調實驗數據的控制與定量分析、模型建立。",
+        features: ["變因設定與定量測量方法論", "數據統計分析與科學建模", "學術口頭發表與海報展示"]
+      },
+      5: {
+        time: "高二上至高二下 · 多元選修 (3+3學分)",
+        title: "生物專題研究 (18週+18週)",
+        desc: "麗山高中的頂尖科研實踐殿堂。經過高一仿生科技領域探索與探究實作的洗禮，有志於生物學科深入研究的同學將進入此專題實驗室。花費一整年時間，在林獻升、郭瓊華老師的指導下開展獨立的學術專題研究，甚至代表學校參加科展、全國小論文比賽。",
+        features: ["獨立生物學科課題深究", "實驗室精密儀器操作與長週期實驗", "學科小論文撰寫與校內外成果發表會"]
+      }
+    };
+
+    function selectPathwayNode(nodeId) {
+      // 1. Visual update of nodes
+      document.querySelectorAll(".map-node").forEach((node, idx) => {
+        if (idx + 1 === nodeId) {
+          node.classList.add("active");
+        } else {
+          node.classList.remove("active");
+        }
+      });
+      
+      // 2. Animate SVG Path progression
+      const activePath = document.getElementById("mapActivePath");
+      const offsets = { 1: 340, 2: 250, 3: 170, 4: 80, 5: 0 };
+      activePath.style.strokeDashoffset = offsets[nodeId];
+      
+      // 3. Update details card
+      const data = pathwayData[nodeId];
+      document.getElementById("nodeTime").innerText = data.time;
+      document.getElementById("nodeTitle").innerText = data.title;
+      document.getElementById("nodeDesc").innerText = data.desc;
+      
+      const featuresUl = document.getElementById("nodeFeatures");
+      featuresUl.innerHTML = data.features.map(f => `<li>${f}</li>`).join('');
+    }
+
+    /* ----------------------------------------------------
+       Assessment Chart Interaction
+       ---------------------------------------------------- */
+    const assessmentData = {
+      individual: {
+        title: "個人評量規準",
+        weight: "60%",
+        items: [
+          {
+            title: "實驗活動操作 (參與度)",
+            weight: "20%",
+            desc: "著重在每週實驗室操作中的操作嚴謹性、安全守則遵守、以及小組成員間的合作表現與出勤情形。",
+            accent: false
+          },
+          {
+            title: "探究實驗報告 (學習單)",
+            weight: "20%",
+            desc: "考核第一週魔鬼氈、第二週奈米自潔與第三週摺疊力學的個人學習單填寫。包含觀察記錄的詳細度、數據整理與推論邏輯。",
+            accent: false
+          },
+          {
+            title: "仿生研究計畫 (個人部分)",
+            weight: "20%",
+            desc: "個人在小組期末「校園生物仿生科技研究方案」企劃中所負責的文獻研究、方案設計草圖與個人口頭答詢表現。",
+            accent: false
+          }
+        ]
+      },
+      group: {
+        title: "分組評量規準",
+        weight: "40%",
+        items: [
+          {
+            title: "小組協作與溝通 (歷程)",
+            weight: "20%",
+            desc: "考核小組在課堂討論、任務分配時的溝通成效、以及團隊在課後作業分配上的分工合作與自律表現。",
+            accent: true
+          },
+          {
+            title: "探究成果發表 (成果報告)",
+            weight: "20%",
+            desc: "對小組於第六週發表的「校園生物仿生科技研究方案」進行總結性評分。評估企劃的科學性、可行性、新穎性與海報/簡報視覺品質。",
+            accent: true
+          }
+        ]
+      }
+    };
+
+    function selectAssessment(category) {
+      // 1. Toggle segment active visual state
+      const segments = document.querySelectorAll(".donut-segment");
+      segments.forEach(seg => {
+        if (category === 'individual' && seg.classList.contains("segment-individual")) {
+          seg.classList.add("active");
+        } else if (category === 'group' && seg.classList.contains("segment-group")) {
+          seg.classList.add("active");
+        } else {
+          seg.classList.remove("active");
+        }
+      });
+      
+      const data = assessmentData[category];
+      
+      // 2. Update center text of chart
+      document.getElementById("chartPercent").innerText = data.weight;
+      document.getElementById("chartLabel").innerText = data.title.substring(0, 4);
+      
+      // 3. Update rubric text panel
+      document.getElementById("rubricCategoryTitle").innerText = data.title;
+      document.getElementById("rubricCategoryWeight").innerText = data.weight;
+      
+      const container = document.getElementById("rubricItemsContainer");
+      container.innerHTML = data.items.map(item => `
+        <article class="rubric-card ${item.accent ? 'accent-border' : ''}">
+          <div class="rubric-card-top">
+            <h4>${item.title}</h4>
+            <span class="weight-tag">佔總分 ${item.weight}</span>
+          </div>
+          <p>${item.desc}</p>
+        </article>
+      `).join('');
+    }
   </script>
+
 </body>
 </html>
